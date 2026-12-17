@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cámaras solares WiFi y alarmas inteligentes en Mérida | Seguridad 360 Mérida</title>
-    <meta name="description" content="Cámara solar WiFi $990 con router gratis, video portero $650 y alarmas WiFi desde $950. Envíos a todo México, instalación profesional en Mérida y 3 meses de garantía.">
+    <meta name="description" content="Cámara solar WiFi $990 con router gratis, video portero $650, alarma WG1T $950 y alarma WiFi $1,450. Envíos a todo México, instalación en Mérida y 3 meses de garantía.">
     <meta name="keywords" content="cámaras solares Mérida, cámaras WiFi Mérida, alarmas para casa Mérida, alarmas WiFi, instalación de cámaras Mérida, seguridad para negocios Mérida">
 
     <meta property="og:title" content="Seguridad 360 Mérida | Cámaras solares y alarmas WiFi">
-    <meta property="og:description" content="Envíos a todo México, instalación en Mérida y 3 meses de garantía. Cámara solar $990 con router gratis, alarmas desde $950.">
+    <meta property="og:description" content="Envíos a todo México, instalación en Mérida y 3 meses de garantía. Cámara solar $990 con router gratis, alarma WG1T $950 y alarma WiFi $1,450.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://seguridad360.vercel.app/">
     <meta property="og:image" content="https://seguridad360.vercel.app/assets/seguridad360/web/og-seguridad360.jpg">
@@ -29,9 +29,9 @@
             theme: {
                 extend: {
                     colors: {
-                        tinta: '#0A1630',        // azul marino de marca (fondos oscuros)
+                        tinta: '#0A1630',
                         'tinta-2': '#12224A',
-                        marca: '#1D5BD8',        // azul del logo
+                        marca: '#1D5BD8',
                         'marca-claro': '#E8F0FF',
                         superficie: '#F5F7FB',
                         linea: '#E3E8F1',
@@ -55,37 +55,42 @@
     </script>
 
     <style>
-        html { scroll-behavior: smooth; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
         body { background: #fff; color: #0F172A; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
         section[id], header[id] { scroll-margin-top: 5rem; }
-        h1, h2, h3 { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; letter-spacing: -0.02em; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; letter-spacing: -0.02em; }
 
-        .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+        .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
         .reveal.active { opacity: 1; transform: none; }
 
         .eyebrow { display: inline-flex; align-items: center; gap: .5rem; font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #1D5BD8; }
         .eyebrow::before { content: ""; width: 1.5rem; height: 2px; background: currentColor; border-radius: 2px; }
         .eyebrow-claro { color: #8FB4FF; }
+        .eyebrow-solar { color: #F2A900; }
 
-        .card { background: #fff; border: 1px solid #E3E8F1; border-radius: 1.5rem; box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.12); transition: box-shadow .3s ease, transform .3s ease; }
-        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 24px 48px -20px rgba(15,23,42,.25); }
+        .card { background: #fff; border: 1px solid #E3E8F1; border-radius: 1.5rem; box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px -12px rgba(15,23,42,.12); transition: box-shadow .3s ease, transform .3s ease, border-color .3s ease; }
+        .card-hover:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(15,23,42,.04), 0 24px 48px -20px rgba(15,23,42,.22); border-color: #CBD5E1; }
 
-        .hero-bg { background: radial-gradient(1200px 600px at 85% -10%, rgba(29,91,216,.45), transparent 60%), radial-gradient(800px 500px at -10% 110%, rgba(242,169,0,.12), transparent 60%), #0A1630; }
+        .hero-bg { background: radial-gradient(1200px 600px at 85% -10%, rgba(29,91,216,.48), transparent 60%), radial-gradient(800px 500px at -10% 110%, rgba(242,169,0,.14), transparent 60%), #0A1630; }
+        .solar-bg { background: radial-gradient(900px 500px at 15% 0%, rgba(242,169,0,.14), transparent 55%), radial-gradient(900px 500px at 90% 100%, rgba(29,91,216,.28), transparent 60%), #0A1630; }
 
-        @keyframes pulse-wa { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.6); } 70% { box-shadow: 0 0 0 14px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+        @keyframes pulse-wa { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 14px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
         .pulse-wa { animation: pulse-wa 2.4s infinite; }
 
         .gallery-thumb { border: 2px solid transparent; opacity: .6; transition: opacity .2s, border-color .2s; }
         .gallery-thumb.active, .gallery-thumb:hover { border-color: #1D5BD8; opacity: 1; }
         .no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
 
+        .filter-btn { transition: all .2s ease; }
+        .filter-btn.active { background: #0A1630; color: #fff; border-color: #0A1630; box-shadow: 0 8px 20px -8px rgba(10,22,48,.45); }
+
         details > summary { list-style: none; cursor: pointer; }
         details > summary::-webkit-details-marker { display: none; }
         details[open] .faq-icon { transform: rotate(45deg); }
 
-        .lightbox { opacity: 0; pointer-events: none; transition: opacity .2s ease; }
-        .lightbox.open { opacity: 1; pointer-events: auto; }
-        .lightbox img { max-height: 84vh; max-width: min(92vw, 1120px); }
+        .modal-backdrop { opacity: 0; pointer-events: none; transition: opacity .2s ease; }
+        .modal-backdrop.open { opacity: 1; pointer-events: auto; }
+        .lightbox img { max-height: 82vh; max-width: min(92vw, 1120px); }
 
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
@@ -96,55 +101,60 @@
 <body class="overflow-x-hidden">
 
     <!-- Botón flotante de WhatsApp -->
-    <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Me%20interesa%20cotizar%20una%20c%C3%A1mara%20o%20alarma%20para%20mi%20casa%20o%20negocio.%20%C2%BFMe%20puedes%20dar%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+    <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Me%20interesa%20cotizar%20una%20c%C3%A1mara%20o%20alarma.%20%C2%BFMe%20puedes%20dar%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
        aria-label="Escríbenos por WhatsApp"
-       class="flex fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 bg-wa text-white p-4 rounded-full shadow-alta pulse-wa hover:scale-105 transition-transform">
-        <i class="fab fa-whatsapp text-3xl"></i>
+       class="flex fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 bg-wa text-white px-4 py-3.5 md:p-4 rounded-full shadow-alta pulse-wa hover:scale-105 transition-transform items-center gap-2">
+        <i class="fab fa-whatsapp text-2xl md:text-3xl"></i>
+        <span class="md:hidden font-semibold text-sm">WhatsApp</span>
     </a>
 
     <!-- =========================================
-         ENCABEZADO
+         ENCABEZADO Y BARRA DE NAVEGACIÓN
     ========================================== -->
-    <div class="bg-tinta text-white/85 text-xs sm:text-sm">
-        <div class="max-w-7xl mx-auto px-5 py-2 flex items-center justify-center gap-x-5 gap-y-1 flex-wrap text-center">
+    <div class="bg-tinta text-white/85 text-xs sm:text-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-5 py-2 flex items-center justify-center gap-x-6 gap-y-1 flex-wrap text-center">
             <span><i class="fas fa-truck-fast text-wa mr-1.5"></i>Envíos a todo México</span>
             <span class="hidden sm:inline"><i class="fas fa-shield-halved text-[#8FB4FF] mr-1.5"></i>3 meses de garantía</span>
-            <span><i class="fas fa-location-dot text-solar mr-1.5"></i>Atención desde Mérida</span>
+            <span><i class="fas fa-location-dot text-solar mr-1.5"></i>Instalación disponible en Mérida</span>
+            <span class="hidden md:inline"><i class="fab fa-whatsapp text-wa mr-1.5"></i>Atención directa por WhatsApp: 999 185 0841</span>
         </div>
     </div>
 
-    <nav id="topbar" class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-linea">
+    <nav id="topbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-linea">
         <div class="max-w-7xl mx-auto px-5 h-16 md:h-[4.5rem] flex items-center justify-between gap-4">
             <a href="#hero" class="flex items-center gap-2.5 shrink-0" aria-label="Seguridad 360 Mérida, inicio">
                 <img src="assets/seguridad360/web/logo360.webp" alt="" width="40" height="40" class="w-10 h-10 object-contain">
                 <span class="font-display font-extrabold text-lg leading-none text-tinta">Seguridad 360<span class="block text-[10px] font-bold text-marca uppercase tracking-[0.24em] mt-1">Mérida</span></span>
             </a>
-            <div class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-suave">
-                <a href="#productos" class="hover:text-tinta">Productos</a>
-                <a href="#camara-solar" class="hover:text-tinta">Cámara solar</a>
-                <a href="#alarmas" class="hover:text-tinta">Alarmas</a>
-                <a href="#instalacion" class="hover:text-tinta">Instalación</a>
-                <a href="#faq" class="hover:text-tinta">Preguntas</a>
+
+            <div class="hidden lg:flex items-center gap-7 text-[15px] font-medium text-suave">
+                <a href="#camara-solar" class="hover:text-tinta transition-colors">Cámara solar</a>
+                <a href="#productos" class="hover:text-tinta transition-colors">Catálogo de productos</a>
+                <a href="#instalacion" class="hover:text-tinta transition-colors">Instalación</a>
+                <a href="#como-comprar" class="hover:text-tinta transition-colors">Cómo comprar</a>
+                <a href="#faq" class="hover:text-tinta transition-colors">Preguntas</a>
             </div>
+
             <div class="flex items-center gap-2">
                 <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20cotizar.%20%C2%BFMe%20puedes%20dar%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
-                   class="bg-wa text-white font-semibold text-sm py-2.5 px-4 rounded-full hover:bg-wa-osc flex items-center gap-2 transition-colors">
-                    <i class="fab fa-whatsapp text-lg"></i><span>Cotizar</span>
+                   class="bg-wa text-white font-semibold text-sm py-2 px-4 sm:py-2.5 sm:px-5 rounded-full hover:bg-wa-osc flex items-center gap-2 transition-colors shadow-sm whitespace-nowrap shrink-0">
+                    <i class="fab fa-whatsapp text-base sm:text-lg"></i><span>Cotizar<span class="hidden sm:inline"> por WhatsApp</span></span>
                 </a>
                 <button type="button" id="menuBtn" onclick="toggleMenu()" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"
-                        class="lg:hidden w-10 h-10 rounded-full border border-linea flex items-center justify-center text-tinta">
+                        class="lg:hidden w-10 h-10 rounded-full border border-linea flex items-center justify-center text-tinta shrink-0">
                     <i class="fas fa-bars"></i>
                 </button>
             </div>
         </div>
+
         <div id="mobileMenu" class="hidden lg:hidden border-t border-linea bg-white">
             <div class="max-w-7xl mx-auto px-5 py-3 grid grid-cols-2 gap-1 text-[15px] font-medium text-tinta">
-                <a href="#productos" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Productos</a>
                 <a href="#camara-solar" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Cámara solar</a>
-                <a href="#alarmas" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Alarmas</a>
+                <a href="#productos" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Catálogo</a>
                 <a href="#instalacion" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Instalación</a>
                 <a href="#como-comprar" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Cómo comprar</a>
                 <a href="#faq" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Preguntas</a>
+                <a href="#cotizar" onclick="toggleMenu(false)" class="py-3 px-3 rounded-xl hover:bg-superficie">Cotizar</a>
             </div>
         </div>
     </nav>
@@ -155,56 +165,56 @@
     <header id="hero" class="hero-bg text-white overflow-hidden">
         <div class="max-w-7xl mx-auto px-5 pt-12 pb-16 md:pt-20 md:pb-24 grid lg:grid-cols-[1.05fr_1fr] gap-12 lg:gap-16 items-center">
             <div class="reveal">
-                <span class="eyebrow eyebrow-claro mb-5">Seguridad para casa y negocio · Mérida, Yuc.</span>
-                <h1 class="text-[2.5rem] leading-[1.08] md:text-6xl md:leading-[1.05] font-extrabold mb-6">
+                <span class="eyebrow eyebrow-claro mb-5">Seguridad inteligente · Mérida y todo México</span>
+                <h1 class="text-[2.45rem] leading-[1.08] md:text-6xl md:leading-[1.05] font-extrabold mb-6">
                     Mira tu casa o negocio desde tu celular, <span class="text-[#8FB4FF]">estés donde estés.</span>
                 </h1>
-                <p class="text-lg text-white/75 mb-8 max-w-xl">
-                    Cámaras solares WiFi, video porteros y alarmas con alerta al celular. Envíos a todo México y servicio de instalación en Mérida.
+                <p class="text-lg text-white/75 mb-8 max-w-xl leading-relaxed">
+                    Cámaras solares WiFi sin cables, video porteros y alarmas con alerta inmediata al celular. Atención personalizada únicamente por WhatsApp, envíos a todo México e instalación profesional en Mérida.
                 </p>
 
                 <div class="flex flex-col sm:flex-row gap-3 mb-10">
                     <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Me%20interesa%20cotizar%20una%20c%C3%A1mara%20o%20alarma%20para%20mi%20casa%20o%20negocio.%20%C2%BFMe%20puedes%20dar%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
-                       class="bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full flex items-center justify-center gap-2 transition-colors shadow-lg shadow-black/20">
+                       class="bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full flex items-center justify-center gap-2.5 transition-colors shadow-lg shadow-black/25">
                         <i class="fab fa-whatsapp text-xl"></i> Cotizar por WhatsApp
                     </a>
                     <a href="#productos" class="border border-white/25 hover:bg-white/10 text-white font-semibold py-4 px-7 rounded-full text-center transition-colors">
-                        Ver productos y precios
+                        Ver todos los productos
                     </a>
                 </div>
 
-                <dl class="grid grid-cols-3 gap-3 max-w-xl">
-                    <a href="#camara-solar" class="rounded-2xl bg-white/[0.06] border border-white/10 p-3 sm:p-4 hover:bg-white/10 transition-colors">
-                        <dt class="text-[11px] sm:text-xs text-white/60">Cámara solar</dt>
-                        <dd class="font-display text-xl sm:text-2xl font-extrabold">$990</dd>
-                        <dd class="text-[10px] sm:text-xs text-wa font-semibold">+ router gratis</dd>
+                <div class="grid grid-cols-3 gap-3 max-w-xl">
+                    <a href="#camara-solar" class="rounded-2xl bg-white/[0.07] border border-white/10 p-3.5 hover:bg-white/10 transition-colors">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-solar/20 text-solar mb-2"><i class="fas fa-solar-panel text-sm"></i></span>
+                        <span class="block text-xs sm:text-sm font-bold text-white">Sin cables</span>
+                        <span class="block text-[11px] text-white/65">Energía solar 24/7</span>
                     </a>
-                    <a href="#productos" class="rounded-2xl bg-white/[0.06] border border-white/10 p-3 sm:p-4 hover:bg-white/10 transition-colors">
-                        <dt class="text-[11px] sm:text-xs text-white/60">Video portero</dt>
-                        <dd class="font-display text-xl sm:text-2xl font-extrabold">$650</dd>
-                        <dd class="text-[10px] sm:text-xs text-white/60">WiFi</dd>
+                    <a href="#productos" class="rounded-2xl bg-white/[0.07] border border-white/10 p-3.5 hover:bg-white/10 transition-colors">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-wa/20 text-wa mb-2"><i class="fas fa-mobile-screen-button text-sm"></i></span>
+                        <span class="block text-xs sm:text-sm font-bold text-white">Alertas al instante</span>
+                        <span class="block text-[11px] text-white/65">Control desde app</span>
                     </a>
-                    <a href="#alarmas" class="rounded-2xl bg-white/[0.06] border border-white/10 p-3 sm:p-4 hover:bg-white/10 transition-colors">
-                        <dt class="text-[11px] sm:text-xs text-white/60">Alarmas WiFi</dt>
-                        <dd class="font-display text-xl sm:text-2xl font-extrabold">$950</dd>
-                        <dd class="text-[10px] sm:text-xs text-white/60">desde</dd>
+                    <a href="#instalacion" class="rounded-2xl bg-white/[0.07] border border-white/10 p-3.5 hover:bg-white/10 transition-colors">
+                        <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-marca/30 text-[#8FB4FF] mb-2"><i class="fas fa-shield-halved text-sm"></i></span>
+                        <span class="block text-xs sm:text-sm font-bold text-white">3 meses garantía</span>
+                        <span class="block text-[11px] text-white/65">Respaldo real</span>
                     </a>
-                </dl>
+                </div>
             </div>
 
             <div class="reveal relative">
-                <div class="relative rounded-[1.75rem] overflow-hidden border border-white/10 shadow-2xl shadow-black/40 bg-black aspect-[16/11]">
+                <div class="relative rounded-[1.75rem] overflow-hidden border border-white/15 shadow-2xl shadow-black/50 bg-black aspect-[16/11]">
                     <video class="w-full h-full object-cover" src="assets/seguridad360/intrusion-video.mp4" poster="assets/seguridad360/web/intrusion-ladrones.webp" autoplay muted loop playsinline></video>
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none"></div>
-                    <span class="absolute top-4 left-4 inline-flex items-center gap-2 bg-red-600/90 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent pointer-events-none"></div>
+                    <span class="absolute top-4 left-4 inline-flex items-center gap-2 bg-red-600/95 text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full shadow">
                         <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span> Grabación real
                     </span>
                 </div>
-                <div class="absolute -bottom-6 left-4 sm:-left-6 bg-white text-texto rounded-2xl shadow-alta p-4 flex items-center gap-3 w-64">
+                <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-left-6 bg-white text-texto rounded-2xl shadow-alta p-4 flex items-center gap-3 sm:w-72">
                     <span class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0"><i class="fas fa-bell"></i></span>
                     <span>
                         <span class="block text-xs text-suave">Ahora · Alerta de movimiento</span>
-                        <span class="block text-sm font-semibold">Movimiento en patio trasero</span>
+                        <span class="block text-sm font-semibold">Movimiento detectado en patio</span>
                     </span>
                 </div>
             </div>
@@ -216,464 +226,587 @@
     ========================================== -->
     <section id="garantias" class="border-b border-linea bg-white">
         <div class="max-w-7xl mx-auto px-5 py-8 md:py-10 grid grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="flex items-start gap-3">
-                <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-hand-holding-dollar"></i></span>
-                <span><b class="block text-[15px]">Envíos a todo México</b><span class="text-suave text-sm">Cotiza tu envío</span></span>
-            </div>
-            <div class="flex items-start gap-3">
-                <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-shield-halved"></i></span>
-                <span><b class="block text-[15px]">3 meses de garantía</b><span class="text-suave text-sm">Respaldo local</span></span>
-            </div>
-            <div class="flex items-start gap-3">
-                <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-screwdriver-wrench"></i></span>
-                <span><b class="block text-[15px]">Instalación profesional</b><span class="text-suave text-sm">Desde $350</span></span>
-            </div>
-            <div class="flex items-start gap-3">
+            <div class="flex items-start gap-3.5">
                 <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-truck-fast"></i></span>
-                <span><b class="block text-[15px]">Instalación en Mérida</b><span class="text-suave text-sm">Servicio local disponible</span></span>
+                <span><b class="block text-[15px] text-tinta">Envíos a todo México</b><span class="text-suave text-sm">Cotiza envío a tu ciudad</span></span>
+            </div>
+            <div class="flex items-start gap-3.5">
+                <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-shield-halved"></i></span>
+                <span><b class="block text-[15px] text-tinta">3 meses de garantía</b><span class="text-suave text-sm">Respaldo directo</span></span>
+            </div>
+            <div class="flex items-start gap-3.5">
+                <span class="w-11 h-11 rounded-xl bg-marca-claro text-marca flex items-center justify-center shrink-0"><i class="fas fa-screwdriver-wrench"></i></span>
+                <span><b class="block text-[15px] text-tinta">Instalación en Mérida</b><span class="text-suave text-sm">Profesional desde $350</span></span>
+            </div>
+            <div class="flex items-start gap-3.5">
+                <span class="w-11 h-11 rounded-xl bg-wa/15 text-wa-osc flex items-center justify-center shrink-0"><i class="fab fa-whatsapp text-lg"></i></span>
+                <span><b class="block text-[15px] text-tinta">Solo WhatsApp</b><span class="text-suave text-sm">Atención rápida: 999 185 0841</span></span>
             </div>
         </div>
     </section>
 
     <!-- =========================================
-         3. PRODUCTOS
+         3. APARTADO PROMOCIONAL: CÁMARA SOLAR + VIDEO YOUTUBE
+    ========================================== -->
+    <section id="camara-solar" class="py-20 md:py-28 solar-bg text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 relative">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+                <div class="max-w-2xl">
+                    <span class="eyebrow eyebrow-solar mb-4">Producto estrella · Promoción especial</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Cámara Solar WiFi de uso rudo</h2>
+                    <p class="text-white/75 text-lg">Vigila entradas, patios, negocios o terrenos sin depender de cables ni recibo de luz. Se recarga con el sol y sigue grabando aunque falle el internet.</p>
+                </div>
+                <div class="inline-flex items-center gap-4 bg-white/[0.08] border border-white/15 rounded-2xl px-6 py-4 shrink-0">
+                    <div>
+                        <span class="block text-xs uppercase tracking-wider text-solar font-bold">Precio especial</span>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="font-display text-4xl font-extrabold">$990</span>
+                            <span class="text-white/70 text-sm">MXN</span>
+                        </div>
+                    </div>
+                    <div class="h-10 w-px bg-white/15"></div>
+                    <div class="text-sm">
+                        <span class="block font-bold text-wa"><i class="fas fa-gift mr-1"></i> Router WiFi gratis</span>
+                        <span class="text-white/70 text-xs">Incluido en tu compra</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                <!-- Columna Media: Video YouTube + Galería interactiva -->
+                <div class="lg:col-span-6 reveal min-w-0">
+                    <div class="rounded-3xl bg-white/[0.06] border border-white/15 p-3 sm:p-4 backdrop-blur-sm">
+                        <!-- Selector Video / Fotos -->
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <div class="inline-flex p-1 rounded-full bg-black/30 border border-white/10">
+                                <button type="button" id="solarTabVideo" onclick="setSolarMedia('video')"
+                                        class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-solar text-tinta">
+                                    <i class="fab fa-youtube mr-1.5"></i>Video de funcionalidades
+                                </button>
+                                <button type="button" id="solarTabPhotos" onclick="setSolarMedia('photos')"
+                                        class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors text-white/80 hover:text-white">
+                                    <i class="fas fa-images mr-1.5"></i>Galería (10 fotos)
+                                </button>
+                            </div>
+                            <span class="hidden sm:inline-flex items-center gap-1.5 text-xs text-white/65 px-2">
+                                <i class="fas fa-circle-play text-solar"></i> Demostración real
+                            </span>
+                        </div>
+
+                        <!-- Panel 1: Video de YouTube (formato vertical/Shorts optimizado) -->
+                        <div id="solarVideoPanel" class="rounded-2xl bg-[#050B18] border border-white/10 p-3 sm:p-4 flex items-center justify-center">
+                            <div class="relative w-full max-w-[310px] aspect-[9/16] rounded-xl overflow-hidden bg-black border border-white/10 shadow-2xl">
+                                <button type="button" id="ytFacadeBtn" onclick="playSolarYouTube()" class="group relative w-full h-full block text-left" aria-label="Reproducir video de funcionalidades de la Cámara Solar en YouTube">
+                                    <img src="https://i.ytimg.com/vi/FudaITZaVBQ/hqdefault.jpg"
+                                         onerror="this.src='assets/seguridad360/web/camara-solar-blanca.webp'"
+                                         alt="Video de funcionalidades de la Cámara Solar WiFi"
+                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-85">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-tinta/95 via-tinta/35 to-black/30"></div>
+                                    <div class="absolute inset-0 flex flex-col items-center justify-center p-5 text-center">
+                                        <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-red-600 group-hover:bg-red-500 group-hover:scale-110 transition-all flex items-center justify-center shadow-2xl shadow-black/60 mb-3">
+                                            <i class="fas fa-play text-white text-xl sm:text-2xl ml-1"></i>
+                                        </span>
+                                        <span class="font-display font-bold text-base sm:text-lg text-white">Reproducir video de funcionalidades</span>
+                                        <span class="text-xs sm:text-sm text-white/75 mt-1">Conoce cómo funciona la cámara solar paso a paso</span>
+                                    </div>
+                                </button>
+                                <div id="ytPlayerContainer" class="hidden w-full h-full"></div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Galería de fotos -->
+                        <div id="solarPhotosPanel" class="hidden">
+                            <div class="relative aspect-[4/3] rounded-2xl overflow-hidden bg-superficie">
+                                <button type="button" onclick="galleries.solar.openCurrent()" class="block w-full h-full" aria-label="Ampliar imagen">
+                                    <img id="solarGalleryMain" src="assets/seguridad360/web/camara-solar-blanca.webp" alt="Cámara solar WiFi con panel solar" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="galleries.solar.change(-1)" aria-label="Imagen anterior" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-left"></i></button>
+                                <button type="button" onclick="galleries.solar.change(1)" aria-label="Imagen siguiente" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/95 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-right"></i></button>
+                                <span id="solarGalleryCaption" class="absolute left-3 bottom-3 bg-white/95 text-tinta rounded-full px-3.5 py-1.5 text-xs font-semibold shadow-sm">Cámara solar</span>
+                            </div>
+                            <div id="solarGalleryThumbs" class="flex gap-2 mt-3 overflow-x-auto no-scrollbar"></div>
+                        </div>
+
+                        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-white/70">
+                            <span>¿Quieres ver más detalles técnicos? Alterna entre video y fotos arriba.</span>
+                            <a href="https://www.youtube.com/watch?v=FudaITZaVBQ" target="_blank" rel="noopener" class="text-solar hover:underline font-semibold inline-flex items-center gap-1">
+                                Ver en YouTube <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Texto + Beneficios + Router -->
+                <div class="lg:col-span-6 reveal">
+                    <div class="grid sm:grid-cols-2 gap-4 mb-6">
+                        <div class="rounded-2xl bg-white/[0.07] border border-white/10 p-5">
+                            <i class="fas fa-solar-panel text-solar text-xl mb-2.5"></i>
+                            <h3 class="font-bold text-white">100% Energía Solar</h3>
+                            <p class="text-sm text-white/70 mt-1">Panel solar + 6 baterías recargables para noche y días nublados.</p>
+                        </div>
+                        <div class="rounded-2xl bg-white/[0.07] border border-white/10 p-5">
+                            <i class="fas fa-arrows-rotate text-[#8FB4FF] text-xl mb-2.5"></i>
+                            <h3 class="font-bold text-white">Movimiento 360°</h3>
+                            <p class="text-sm text-white/70 mt-1">Gira el lente desde tu celular con detección inteligente.</p>
+                        </div>
+                        <div class="rounded-2xl bg-white/[0.07] border border-white/10 p-5">
+                            <i class="fas fa-sd-card text-[#8FB4FF] text-xl mb-2.5"></i>
+                            <h3 class="font-bold text-white">Graba sin internet</h3>
+                            <p class="text-sm text-white/70 mt-1">Guarda evidencia en microSD aun si falla la red.</p>
+                        </div>
+                        <div class="rounded-2xl bg-white/[0.07] border border-white/10 p-5">
+                            <i class="fas fa-cloud-rain text-[#8FB4FF] text-xl mb-2.5"></i>
+                            <h3 class="font-bold text-white">Uso rudo IP67</h3>
+                            <p class="text-sm text-white/70 mt-1">Cuerpo metálico resistente a sol, lluvia y audio bidireccional.</p>
+                        </div>
+                    </div>
+
+                    <!-- Router gratis incluido -->
+                    <div class="rounded-3xl bg-white text-texto p-6 mb-7 shadow-alta">
+                        <div class="flex items-start gap-4 sm:gap-5">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/router-wifi.webp', 'Router WiFi incluido gratis con la cámara solar')" class="w-20 h-20 sm:w-24 sm:h-24 shrink-0 rounded-2xl bg-superficie border border-linea overflow-hidden hover:border-marca transition-colors">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/router-wifi.webp" alt="Router WiFi incluido" class="w-full h-full object-contain p-2">
+                            </button>
+                            <div>
+                                <span class="inline-block bg-wa/15 text-wa-osc text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full mb-1.5">Incluido gratis</span>
+                                <h3 class="font-bold text-lg text-tinta leading-snug">Router WiFi dedicado de regalo</h3>
+                                <p class="text-sm text-suave mt-1">Conexión más estable y sin problemas de compatibilidad con módems Telmex o Infinitum.</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between text-xs sm:text-sm font-semibold text-tinta bg-superficie rounded-2xl px-4 py-3 border border-linea">
+                            <span class="flex items-center gap-1.5"><i class="fas fa-globe text-suave"></i>Tu módem</span>
+                            <i class="fas fa-arrow-right text-marca"></i>
+                            <span class="flex items-center gap-1.5 text-marca"><i class="fas fa-wifi"></i>Router gratis</span>
+                            <i class="fas fa-arrow-right text-marca"></i>
+                            <span class="flex items-center gap-1.5"><i class="fas fa-video text-suave"></i>Cámara</span>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20C%C3%A1mara%20Solar%20WiFi%20de%20%24990%20con%20router%20gratis.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                           class="bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full text-center flex items-center justify-center gap-2 transition-colors shadow-lg shadow-black/25">
+                            <i class="fab fa-whatsapp text-xl"></i> Pedir Cámara Solar · $990
+                        </a>
+                        <button type="button" onclick="playSolarYouTube(true)"
+                                class="border border-white/25 hover:bg-white/10 text-white font-semibold py-4 px-6 rounded-full flex items-center justify-center gap-2 transition-colors">
+                            <i class="fab fa-youtube text-red-400 text-lg"></i> Ver video de funciones
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         4. CATÁLOGO UNIFICADO DE PRODUCTOS
     ========================================== -->
     <section id="productos" class="py-20 md:py-28 bg-superficie">
         <div class="max-w-7xl mx-auto px-5">
-            <div class="max-w-2xl mb-12 md:mb-16 reveal">
-                <span class="eyebrow mb-4">Productos</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">Elige cómo quieres protegerte</h2>
-                <p class="text-suave text-lg">Precios claros, equipo listo para usar y asesoría por WhatsApp sin compromiso.</p>
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal">
+                <div class="max-w-2xl">
+                    <span class="eyebrow mb-4">Catálogo completo</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-3">Todos nuestros equipos en un solo lugar</h2>
+                    <p class="text-suave text-lg">Compara precios, elige el equipo ideal para tu casa, negocio o bodega y pídelo directo por WhatsApp.</p>
+                </div>
+
+                <!-- Filtros interactivos -->
+                <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar productos por categoría">
+                    <button type="button" onclick="filterCatalog('all')" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full border border-linea bg-white text-sm font-semibold text-tinta">
+                        Todos (6)
+                    </button>
+                    <button type="button" onclick="filterCatalog('camaras')" data-filter="camaras" class="filter-btn px-5 py-2.5 rounded-full border border-linea bg-white text-sm font-semibold text-suave hover:text-tinta">
+                        Cámaras y Portero (2)
+                    </button>
+                    <button type="button" onclick="filterCatalog('alarmas')" data-filter="alarmas" class="filter-btn px-5 py-2.5 rounded-full border border-linea bg-white text-sm font-semibold text-suave hover:text-tinta">
+                        Alarmas WiFi (4)
+                    </button>
+                </div>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Cámara solar -->
-                <article class="card card-hover overflow-hidden flex flex-col reveal">
-                    <div class="relative aspect-[4/3] bg-superficie">
-                        <img loading="lazy" decoding="async" src="assets/seguridad360/web/camara-solar-blanca.webp" alt="Cámara solar WiFi con panel solar" class="w-full h-full object-cover">
-                        <span class="absolute top-4 left-4 bg-tinta text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Más vendida</span>
-                    </div>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Cámara Solar WiFi</h3>
-                        <p class="text-suave text-sm mt-1 mb-5">Para entradas, patios, negocios y terrenos. No necesita luz eléctrica.</p>
-                        <div class="flex items-baseline gap-2 mb-1">
-                            <span class="font-display text-4xl font-extrabold text-tinta">$990</span><span class="text-suave text-sm">MXN</span>
-                        </div>
-                        <p class="text-sm font-semibold text-wa-osc mb-6"><i class="fas fa-gift mr-1"></i> Incluye router WiFi gratis</p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Panel solar + 6 baterías recargables</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Alertas de movimiento al celular</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Graba en microSD aunque no haya internet</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Audio de doble vía · cuerpo metálico</li>
-                        </ul>
-                        <div class="grid grid-cols-2 gap-2">
-                            <a href="#camara-solar" class="text-center border border-linea font-semibold py-3 rounded-full hover:bg-superficie text-sm">Ver detalles</a>
-                            <a href="https://wa.me/529991990841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20C%C3%A1mara%20Solar%20WiFi%20de%20%24990%20con%20router%20gratis.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-3 rounded-full text-sm"><i class="fab fa-whatsapp mr-1"></i>La quiero</a>
-                        </div>
-                    </div>
-                </article>
+            <!-- BLOQUE A: CÁMARAS Y VIDEO PORTERO -->
+            <div id="grupo-camaras" class="catalog-group mb-14" data-category="camaras">
+                <div class="flex items-center justify-between gap-4 mb-6">
+                    <h3 class="text-xl md:text-2xl font-extrabold text-tinta flex items-center gap-2.5">
+                        <span class="w-9 h-9 rounded-xl bg-marca-claro text-marca flex items-center justify-center text-base"><i class="fas fa-video"></i></span>
+                        Cámaras y Video Portero
+                    </h3>
+                    <span class="text-xs sm:text-sm text-suave font-medium">Instalación en Mérida desde $350</span>
+                </div>
 
-                <!-- Video portero -->
-                <article class="card card-hover overflow-hidden flex flex-col reveal">
-                    <div class="aspect-[4/3] bg-white border-b border-linea">
-                        <img loading="lazy" decoding="async" src="assets/seguridad360/web/video-portero-producto.webp" alt="Video portero WiFi con timbre receptor" class="w-full h-full object-contain p-6">
-                    </div>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Video Portero WiFi</h3>
-                        <p class="text-suave text-sm mt-1 mb-5">Ve y habla con quien toca tu puerta desde el celular, aunque no estés.</p>
-                        <div class="flex items-baseline gap-2 mb-1">
-                            <span class="font-display text-4xl font-extrabold text-tinta">$650</span><span class="text-suave text-sm">MXN</span>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- 1. Cámara Solar WiFi ($990) -->
+                    <article class="card card-hover overflow-hidden flex flex-col sm:flex-row reveal">
+                        <div class="relative sm:w-5/12 aspect-[4/3] sm:aspect-auto bg-superficie shrink-0">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/camara-solar-blanca.webp', 'Cámara Solar WiFi $990 + Router WiFi gratis')" class="w-full h-full block">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/camara-solar-blanca.webp" alt="Cámara solar WiFi con panel solar" class="w-full h-full object-cover">
+                            </button>
+                            <span class="absolute top-4 left-4 bg-tinta text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Más vendida</span>
                         </div>
-                        <p class="text-sm text-suave mb-6">Timbre receptor incluido</p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Cámara Full HD para tu entrada</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Ves y hablas desde el celular</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Visión nocturna</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Conexión WiFi</li>
-                        </ul>
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20el%20Video%20Portero%20WiFi%20de%20%24650.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-3 rounded-full text-sm"><i class="fab fa-whatsapp mr-1"></i>Lo quiero</a>
-                    </div>
-                </article>
+                        <div class="p-6 md:p-7 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-3">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Negocio</span>
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Bodega / Terreno</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Cámara Solar WiFi</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Sin luz eléctrica ni cables. Ideal para entradas, patios y terrenos.</p>
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-display text-3xl font-extrabold text-tinta">$990</span><span class="text-suave text-sm">MXN</span>
+                            </div>
+                            <p class="text-xs font-bold text-wa-osc mb-4"><i class="fas fa-gift mr-1"></i> Incluye router WiFi gratis</p>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Panel solar + 6 baterías recargables</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Graba en microSD sin internet</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Audio doble vía · IP67 exterior</li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="playSolarYouTube(true)" class="text-center border border-linea font-semibold py-2.5 px-3 rounded-full hover:bg-superficie text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                                    <i class="fab fa-youtube text-red-600"></i> Ver video
+                                </button>
+                                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20C%C3%A1mara%20Solar%20WiFi%20de%20%24990%20con%20router%20gratis.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-2.5 px-3 rounded-full text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                                    <i class="fab fa-whatsapp"></i> La quiero
+                                </a>
+                            </div>
+                        </div>
+                    </article>
 
-                <!-- Alarmas -->
-                <article class="card card-hover overflow-hidden flex flex-col reveal md:col-span-2 lg:col-span-1">
-                    <div class="aspect-[4/3] bg-white border-b border-linea">
-                        <img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-wifi.webp" alt="Kit de alarma WiFi con sensores inalámbricos" class="w-full h-full object-contain p-6">
-                    </div>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Alarmas WiFi</h3>
-                        <p class="text-suave text-sm mt-1 mb-5">Sirena y alerta a tu celular si alguien abre una puerta o entra.</p>
-                        <div class="flex items-baseline gap-2 mb-1">
-                            <span class="text-suave text-sm">desde</span><span class="font-display text-4xl font-extrabold text-tinta">$950</span><span class="text-suave text-sm">MXN</span>
+                    <!-- 2. Video Portero WiFi ($650) -->
+                    <article class="card card-hover overflow-hidden flex flex-col sm:flex-row reveal">
+                        <div class="relative sm:w-5/12 aspect-[4/3] sm:aspect-auto bg-white border-b sm:border-b-0 sm:border-r border-linea shrink-0">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/video-portero-producto.webp', 'Video Portero WiFi $650 con timbre receptor incluido')" class="w-full h-full block p-5">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/video-portero-producto.webp" alt="Video portero WiFi con timbre receptor" class="w-full h-full object-contain">
+                            </button>
                         </div>
-                        <p class="text-sm text-suave mb-6">4 opciones · nueva WG1T con Alexa</p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sensores de puerta, ventana y movimiento</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sirena potente</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Control y alertas desde la app</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Puedes agregar más sensores</li>
-                        </ul>
-                        <a href="#alarmas" class="text-center bg-tinta hover:bg-tinta-2 text-white font-semibold py-3 rounded-full text-sm">Comparar alarmas <i class="fas fa-arrow-down ml-1"></i></a>
-                    </div>
-                </article>
+                        <div class="p-6 md:p-7 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-3">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Casa</span>
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Oficina</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Video Portero WiFi</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Ve y habla con quien toca tu puerta desde el celular, estés donde estés.</p>
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-display text-3xl font-extrabold text-tinta">$650</span><span class="text-suave text-sm">MXN</span>
+                            </div>
+                            <p class="text-xs font-medium text-suave mb-4">Timbre receptor inalámbrico incluido</p>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Cámara Full HD para entrada</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Visión nocturna y alerta al tocar</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Audio en vivo desde tu celular</li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openLightbox('assets/seguridad360/web/video-portero-app.webp', 'Video Portero WiFi desde la app en tu celular')" class="text-center border border-linea font-semibold py-2.5 px-3 rounded-full hover:bg-superficie text-xs sm:text-sm">
+                                    Ver en celular
+                                </button>
+                                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20el%20Video%20Portero%20WiFi%20de%20%24650.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-2.5 px-3 rounded-full text-xs sm:text-sm flex items-center justify-center gap-1.5">
+                                    <i class="fab fa-whatsapp"></i> Lo quiero
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- BLOQUE B: ALARMAS INTELIGENTES (WG1T $950 JUNTO A ALARMA WIFI $1,450 + 3G $1,650 + A MEDIDA) -->
+            <div id="grupo-alarmas" class="catalog-group" data-category="alarmas">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+                    <h3 class="text-xl md:text-2xl font-extrabold text-tinta flex items-center gap-2.5">
+                        <span class="w-9 h-9 rounded-xl bg-marca-claro text-marca flex items-center justify-center text-base"><i class="fas fa-bell"></i></span>
+                        Alarmas Inteligentes
+                    </h3>
+                    <span class="text-xs sm:text-sm text-suave font-medium">Todas suenan y envían alerta a tu celular · Instalación en Mérida desde $1,100</span>
+                </div>
+
+                <!-- Grid ordenado: $950 WG1T justo al lado de $1,450 Alarma WiFi -->
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+                    <!-- 1. Alarma WiFi WG1T ($950) -->
+                    <article class="card card-hover overflow-hidden flex flex-col reveal">
+                        <div class="relative aspect-[4/3] bg-white border-b border-linea">
+                            <button type="button" onclick="openWg1tModal(0)" class="w-full h-full block" aria-label="Ver galería de Alarma WiFi WG1T">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/wg1t-principal.webp" alt="Alarma WiFi inteligente WG1T" class="w-full h-full object-cover">
+                            </button>
+                            <span class="absolute top-3.5 left-3.5 bg-solar text-tinta text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Nueva · Alexa</span>
+                            <button type="button" onclick="openWg1tModal(0)" class="absolute bottom-3 right-3 bg-white/95 hover:bg-white text-tinta text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm border border-linea">
+                                <i class="fas fa-images mr-1 text-marca"></i>13 fotos
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-2.5">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Casa / Depto</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Alarma WiFi WG1T</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Panel luminoso compacto (9×9 cm). Compatible con Alexa, Google y Tuya Smart Life.</p>
+                            <div class="flex items-baseline gap-2 mb-4">
+                                <span class="font-display text-3xl font-extrabold text-tinta">$950</span>
+                                <span class="text-suave text-sm">MXN</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sirena 88 dB (sonora o silenciosa)</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sensor de movimiento + puerta + control</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Batería respaldo 3 h y antisabotaje</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Soporta hasta 24 sensores</li>
+                            </ul>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button type="button" onclick="openWg1tModal(0)" class="text-center border border-linea font-semibold py-2.5 rounded-full hover:bg-superficie text-xs sm:text-sm">
+                                    Ver fotos
+                                </button>
+                                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20Alarma%20WiFi%20WG1T%20de%20%24950.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                                   class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-2.5 rounded-full text-xs sm:text-sm flex items-center justify-center gap-1">
+                                    <i class="fab fa-whatsapp"></i>La quiero
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Alarma WiFi ($1,450) — Justo al lado de la de $950 -->
+                    <article class="card card-hover overflow-hidden flex flex-col reveal">
+                        <div class="relative aspect-[4/3] bg-white border-b border-linea">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-wifi.webp', 'Alarma WiFi $1,450 con 5 sensores inalámbricos')" class="w-full h-full block p-5">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-wifi.webp" alt="Alarma WiFi con sensores inalámbricos" class="w-full h-full object-contain">
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-2.5">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Casa / Negocio</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Alarma WiFi</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Kit completo para casas y locales comerciales con internet estable.</p>
+                            <div class="flex items-baseline gap-2 mb-4">
+                                <span class="font-display text-3xl font-extrabold text-tinta">$1,450</span>
+                                <span class="text-suave text-sm">MXN</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>5 sensores inalámbricos incluidos</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sirena de alta potencia</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Alertas y control desde la app</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Expandible con más sensores</li>
+                            </ul>
+                            <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20Alarma%20WiFi%20de%20%241%2C450.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                               class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-2.5 rounded-full text-sm flex items-center justify-center gap-1.5">
+                                <i class="fab fa-whatsapp"></i>Quiero esta alarma
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 3. Alarma WiFi + 3G ($1,650) -->
+                    <article class="card card-hover overflow-hidden flex flex-col reveal ring-2 ring-marca relative">
+                        <span class="absolute top-3.5 right-3.5 z-10 bg-marca text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Recomendada</span>
+                        <div class="relative aspect-[4/3] bg-white border-b border-linea">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-3g-wifi.webp', 'Alarma WiFi + 3G por $1,650')" class="w-full h-full block p-5">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-3g-wifi.webp" alt="Alarma WiFi + 3G con sensores inalámbricos" class="w-full h-full object-contain">
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-2.5">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Bodega / Casa sola</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Alarma WiFi + 3G</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Doble respaldo: sigue avisando por SIM card si se va el internet.</p>
+                            <div class="flex items-baseline gap-2 mb-4">
+                                <span class="font-display text-3xl font-extrabold text-tinta">$1,650</span>
+                                <span class="text-suave text-sm">MXN</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>5 sensores inalámbricos incluidos</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Funciona con WiFi y SIM card</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sirena y alertas en tiempo real</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Ideal si no hay internet fijo</li>
+                            </ul>
+                            <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20Alarma%20WiFi%20%2B%203G%20de%20%241%2C650.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                               class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-2.5 rounded-full text-sm flex items-center justify-center gap-1.5">
+                                <i class="fab fa-whatsapp"></i>Quiero esta alarma
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- 4. Alarma a medida (Cotizar) -->
+                    <article class="card card-hover overflow-hidden flex flex-col reveal">
+                        <div class="relative aspect-[4/3] bg-white border-b border-linea overflow-hidden">
+                            <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-casa-negocio.webp', 'Alarma WiFi a medida para casa o negocio')" class="w-full h-full block">
+                                <img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-casa-negocio.webp" alt="Sistema de alarma WiFi para casa o negocio" class="w-full h-full object-cover">
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-grow">
+                            <div class="flex flex-wrap gap-1.5 mb-2.5">
+                                <span class="text-[11px] font-semibold bg-marca-claro text-marca px-2.5 py-0.5 rounded-full">Lugares grandes</span>
+                            </div>
+                            <h4 class="text-xl font-bold text-tinta">Alarma a medida</h4>
+                            <p class="text-suave text-sm mt-1 mb-4">Armamos tu kit exacto para propiedades grandes o con múltiples entradas.</p>
+                            <div class="flex items-baseline gap-2 mb-4">
+                                <span class="font-display text-3xl font-extrabold text-tinta">Cotizar</span>
+                                <span class="text-suave text-sm">según sensores</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-texto/80 mb-6 flex-grow">
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sensores de puerta y ventana</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sensores de movimiento PIR</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Sirena de alta potencia</li>
+                                <li class="flex gap-2.5"><i class="fas fa-check text-marca mt-0.5"></i>Controles remotos extra</li>
+                            </ul>
+                            <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20cotizar%20una%20alarma%20a%20medida%20para%20mi%20casa%20o%20negocio.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                               class="text-center border border-tinta text-tinta hover:bg-tinta hover:text-white font-semibold py-2.5 rounded-full text-sm transition-colors flex items-center justify-center gap-1.5">
+                                <i class="fab fa-whatsapp"></i>Cotizar a medida
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Comparativa rápida de alarmas dentro del mismo catálogo -->
+                <div class="mt-10 card overflow-x-auto reveal">
+                    <table class="w-full text-[15px] text-left min-w-[680px]">
+                        <thead class="bg-superficie text-tinta border-b border-linea">
+                            <tr>
+                                <th class="py-4 px-6 font-semibold text-suave text-sm">Comparativa rápida</th>
+                                <th class="py-4 px-4 font-bold">WG1T <span class="text-[10px] font-bold uppercase bg-solar text-tinta px-1.5 py-0.5 rounded ml-1">Nueva</span></th>
+                                <th class="py-4 px-4 font-bold">Alarma WiFi</th>
+                                <th class="py-4 px-4 font-bold text-marca">WiFi + 3G</th>
+                                <th class="py-4 px-4 font-bold">A medida</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-linea bg-white">
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Precio</td>
+                                <td class="px-4 font-bold text-tinta">$950</td>
+                                <td class="px-4 font-bold text-tinta">$1,450</td>
+                                <td class="px-4 font-bold text-tinta">$1,650</td>
+                                <td class="px-4 font-semibold text-tinta">Cotizar</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Sensores incluidos</td>
+                                <td class="px-4">Movimiento + puerta</td>
+                                <td class="px-4">5 inalámbricos</td>
+                                <td class="px-4">5 inalámbricos</td>
+                                <td class="px-4">Los que necesites</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Sirena + alerta al celular</td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i> <span class="text-sm text-suave">88 dB</span></td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i></td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i></td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i></td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Control por voz (Alexa / Google)</td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i></td>
+                                <td class="px-4"><i class="fas fa-minus text-suave/50"></i></td>
+                                <td class="px-4"><i class="fas fa-minus text-suave/50"></i></td>
+                                <td class="px-4 text-sm text-suave">Según equipo</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Avisa aunque no haya internet</td>
+                                <td class="px-4"><i class="fas fa-minus text-suave/50"></i></td>
+                                <td class="px-4"><i class="fas fa-minus text-suave/50"></i></td>
+                                <td class="px-4"><i class="fas fa-check text-wa-osc"></i> <span class="text-sm text-suave">con SIM</span></td>
+                                <td class="px-4 text-sm text-suave">Según equipo</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Ideal para</td>
+                                <td class="px-4">Casa o departamento</td>
+                                <td class="px-4">Casa o local</td>
+                                <td class="px-4">Bodega, casa sola</td>
+                                <td class="px-4">Lugares grandes</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-6 text-suave">Instalación en Mérida</td>
+                                <td class="px-4 text-suave" colspan="4">Desde $1,100 MXN (opcional)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- =========================================
-         4. ¿QUÉ QUIERES PROTEGER?
-    ========================================== -->
-    <section id="que-proteger" class="py-20 md:py-28 bg-white">
-        <div class="max-w-7xl mx-auto px-5">
-            <div class="max-w-2xl mb-12 reveal">
-                <span class="eyebrow mb-4">¿No sabes cuál elegir?</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">Dinos qué quieres cuidar</h2>
-                <p class="text-suave text-lg">Esta es nuestra recomendación según el lugar. Te cotizamos todo junto, con instalación.</p>
-            </div>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="card p-7 flex flex-col reveal">
-                    <span class="w-12 h-12 rounded-2xl bg-marca-claro text-marca flex items-center justify-center text-xl mb-5"><i class="fas fa-house"></i></span>
-                    <h3 class="text-xl font-bold text-tinta">Casa</h3>
-                    <p class="text-suave text-sm mt-1 mb-5">Se queda sola mientras trabajas o sales de viaje.</p>
-                    <ul class="space-y-2 text-[15px] mb-7 flex-grow">
-                        <li class="flex justify-between gap-3 border-b border-linea pb-2"><span>Alarma WiFi WG1T</span><b>$950</b></li>
-                        <li class="flex justify-between gap-3"><span>Video Portero WiFi</span><b>$650</b></li>
-                    </ul>
-                    <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20proteger%20mi%20CASA.%20%C2%BFQu%C3%A9%20me%20recomiendas%20y%20cu%C3%A1nto%20sale%20con%20instalaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center border border-linea hover:border-wa hover:bg-wa hover:text-white font-semibold py-3 rounded-full text-sm transition-colors"><i class="fab fa-whatsapp mr-1"></i>Cotizar para mi casa</a>
-                </div>
-                <div class="card p-7 flex flex-col reveal">
-                    <span class="w-12 h-12 rounded-2xl bg-marca-claro text-marca flex items-center justify-center text-xl mb-5"><i class="fas fa-store"></i></span>
-                    <h3 class="text-xl font-bold text-tinta">Negocio</h3>
-                    <p class="text-suave text-sm mt-1 mb-5">Local, oficina, taller o restaurante.</p>
-                    <ul class="space-y-2 text-[15px] mb-7 flex-grow">
-                        <li class="flex justify-between gap-3 border-b border-linea pb-2"><span>Cámara Solar WiFi</span><b>$990</b></li>
-                        <li class="flex justify-between gap-3"><span>Alarma WiFi</span><b>desde $950</b></li>
-                    </ul>
-                    <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20proteger%20mi%20NEGOCIO.%20%C2%BFQu%C3%A9%20me%20recomiendas%20y%20cu%C3%A1nto%20sale%20con%20instalaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center border border-linea hover:border-wa hover:bg-wa hover:text-white font-semibold py-3 rounded-full text-sm transition-colors"><i class="fab fa-whatsapp mr-1"></i>Cotizar para mi negocio</a>
-                </div>
-                <div class="card p-7 flex flex-col reveal">
-                    <span class="w-12 h-12 rounded-2xl bg-marca-claro text-marca flex items-center justify-center text-xl mb-5"><i class="fas fa-warehouse"></i></span>
-                    <h3 class="text-xl font-bold text-tinta">Bodega o terreno</h3>
-                    <p class="text-suave text-sm mt-1 mb-5">Propiedad sola, sin luz o con internet inestable.</p>
-                    <ul class="space-y-2 text-[15px] mb-7 flex-grow">
-                        <li class="flex justify-between gap-3 border-b border-linea pb-2"><span>Cámara Solar WiFi</span><b>$990</b></li>
-                        <li class="flex justify-between gap-3"><span>Alarma WiFi + 3G</span><b>$1,650</b></li>
-                    </ul>
-                    <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20proteger%20una%20BODEGA%20o%20TERRENO.%20%C2%BFQu%C3%A9%20me%20recomiendas%20y%20cu%C3%A1nto%20sale%20con%20instalaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center border border-linea hover:border-wa hover:bg-wa hover:text-white font-semibold py-3 rounded-full text-sm transition-colors"><i class="fab fa-whatsapp mr-1"></i>Cotizar para bodega</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================
-         5. CÁMARA SOLAR (DETALLE + GALERÍA + ROUTER)
-    ========================================== -->
-    <section id="camara-solar" class="py-20 md:py-28 bg-superficie">
-        <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-            <!-- Galería -->
-            <div class="reveal min-w-0 lg:sticky lg:top-28">
-                <div class="card p-3">
-                    <div class="relative aspect-square rounded-2xl overflow-hidden bg-superficie">
-                        <button type="button" onclick="galleries.solar.openCurrent()" class="block w-full h-full" aria-label="Ampliar imagen">
-                            <img id="solarGalleryMain" src="assets/seguridad360/web/camara-solar-blanca.webp" alt="Cámara solar WiFi con panel solar" class="w-full h-full object-cover">
-                        </button>
-                        <button type="button" onclick="galleries.solar.change(-1)" aria-label="Imagen anterior" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-left"></i></button>
-                        <button type="button" onclick="galleries.solar.change(1)" aria-label="Imagen siguiente" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-right"></i></button>
-                        <span id="solarGalleryCaption" class="absolute left-3 bottom-3 bg-white/90 text-tinta rounded-full px-3 py-1.5 text-xs font-semibold">Cámara solar</span>
-                    </div>
-                    <div id="solarGalleryThumbs" class="flex gap-2 mt-3 overflow-x-auto no-scrollbar"></div>
-                </div>
-            </div>
-
-            <!-- Texto -->
-            <div class="reveal">
-                <span class="eyebrow mb-4">Cámara solar de uso rudo</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-5">Vigila todo el día, sin cables ni recibo de luz</h2>
-                <p class="text-suave text-lg mb-8">Se carga con el sol y guarda energía en 6 baterías para la noche y los días nublados. Aunque se vaya el internet, sigue grabando en la memoria microSD.</p>
-
-                <div class="grid sm:grid-cols-2 gap-4 mb-10">
-                    <div class="card p-5"><i class="fas fa-solar-panel text-solar text-xl mb-3"></i><h3 class="font-bold text-tinta">Energía solar</h3><p class="text-sm text-suave mt-1">Panel + 6 baterías recargables.</p></div>
-                    <div class="card p-5"><i class="fas fa-arrows-rotate text-marca text-xl mb-3"></i><h3 class="font-bold text-tinta">Vista panorámica</h3><p class="text-sm text-suave mt-1">Domo con movimiento total desde la app.</p></div>
-                    <div class="card p-5"><i class="fas fa-sd-card text-marca text-xl mb-3"></i><h3 class="font-bold text-tinta">Grabación local</h3><p class="text-sm text-suave mt-1">Sigue grabando sin internet.</p></div>
-                    <div class="card p-5"><i class="fas fa-comments text-marca text-xl mb-3"></i><h3 class="font-bold text-tinta">Habla y escucha</h3><p class="text-sm text-suave mt-1">Micrófono y bocina integrados.</p></div>
-                </div>
-
-                <!-- Router incluido -->
-                <div class="card p-6 md:p-7 mb-8">
-                    <div class="flex items-start gap-5">
-                        <button type="button" onclick="openLightbox('assets/seguridad360/web/router-wifi.webp', 'Router WiFi incluido gratis con la cámara solar')" class="w-24 h-24 shrink-0 rounded-2xl bg-superficie overflow-hidden">
-                            <img loading="lazy" decoding="async" src="assets/seguridad360/web/router-wifi.webp" alt="Router WiFi incluido" class="w-full h-full object-contain p-2">
-                        </button>
-                        <div>
-                            <p class="text-xs font-bold uppercase tracking-wider text-wa-osc mb-1">Incluido gratis</p>
-                            <h3 class="font-bold text-lg text-tinta mb-1">Router WiFi dedicado</h3>
-                            <p class="text-sm text-suave">Conexión más estable y sin problemas de compatibilidad con módems como Telmex/Infinitum.</p>
-                        </div>
-                    </div>
-                    <div class="mt-5 flex items-center justify-between text-xs sm:text-sm font-semibold text-tinta bg-superficie rounded-2xl px-4 py-3">
-                        <span class="flex items-center gap-2"><i class="fas fa-globe text-suave"></i>Tu módem</span>
-                        <i class="fas fa-arrow-right text-marca"></i>
-                        <span class="flex items-center gap-2"><i class="fas fa-wifi text-marca"></i>Router gratis</span>
-                        <i class="fas fa-arrow-right text-marca"></i>
-                        <span class="flex items-center gap-2"><i class="fas fa-video text-suave"></i>Cámara</span>
-                    </div>
-                </div>
-
-                <div class="flex flex-col sm:flex-row sm:items-center gap-4">
-                    <a href="https://wa.me/529991990841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20C%C3%A1mara%20Solar%20WiFi%20de%20%24990%20con%20router%20gratis.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full text-center"><i class="fab fa-whatsapp mr-2"></i>Pedir cámara solar · $990</a>
-                    <span class="text-sm text-suave">Instalación y configuración desde $350</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================
-         6. ALARMAS: ¿CUÁL TE CONVIENE?
-    ========================================== -->
-    <section id="alarmas" class="py-20 md:py-28 bg-white">
-        <div class="max-w-7xl mx-auto px-5">
-            <div class="max-w-2xl mb-12 reveal">
-                <span class="eyebrow mb-4">Alarmas inteligentes</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">¿Cuál alarma te conviene?</h2>
-                <p class="text-suave text-lg">Todas suenan y te avisan al celular. La diferencia es el respaldo, las funciones inteligentes y el tamaño del lugar.</p>
-            </div>
-
-            <!-- Alarma WG1T destacada -->
-            <article id="alarma-wg1t" class="card overflow-hidden grid lg:grid-cols-2 mb-10 reveal">
-                <div class="p-3 bg-superficie min-w-0">
-                    <div class="relative aspect-square rounded-2xl overflow-hidden bg-white">
-                        <button type="button" onclick="galleries.wg1t.openCurrent()" class="block w-full h-full" aria-label="Ampliar imagen">
-                            <img id="wg1tGalleryMain" src="assets/seguridad360/web/wg1t-principal.webp" alt="Alarma WiFi inteligente WG1T" class="w-full h-full object-cover">
-                        </button>
-                        <button type="button" onclick="galleries.wg1t.change(-1)" aria-label="Imagen anterior" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-left"></i></button>
-                        <button type="button" onclick="galleries.wg1t.change(1)" aria-label="Imagen siguiente" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-right"></i></button>
-                        <span id="wg1tGalleryCaption" class="absolute left-3 bottom-3 bg-white/90 text-tinta rounded-full px-3 py-1.5 text-xs font-semibold">Alarma WiFi WG1T</span>
-                    </div>
-                    <div id="wg1tGalleryThumbs" class="flex gap-2 mt-3 overflow-x-auto no-scrollbar"></div>
-                </div>
-                <div class="p-7 md:p-10 flex flex-col">
-                    <div class="flex items-center gap-2 mb-4">
-                        <span class="bg-solar text-tinta text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Nueva</span>
-                        <span class="text-xs font-semibold text-suave">Modelo WG1T · Tuya Smart Life</span>
-                    </div>
-                    <h3 class="text-2xl md:text-3xl font-extrabold text-tinta mb-2">Alarma WiFi Inteligente con panel luminoso</h3>
-                    <p class="text-suave mb-5">Compacta, moderna y fácil de usar. Suena, se ilumina y te avisa al celular. Se arma con el control remoto, desde la app o con tu voz.</p>
-                    <p class="mb-6"><span class="font-display text-3xl font-extrabold text-tinta" data-precio-wg1t>$950</span> <span class="text-suave text-sm">MXN</span></p>
-                    <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-2.5 text-[15px] text-texto/80 mb-7">
-                        <li class="flex gap-3"><i class="fas fa-bullhorn text-marca mt-1 w-4 text-center"></i>Sirena interna de 88 dB</li>
-                        <li class="flex gap-3"><i class="fas fa-mobile-screen text-marca mt-1 w-4 text-center"></i>Alertas push al celular</li>
-                        <li class="flex gap-3"><i class="fas fa-volume-xmark text-marca mt-1 w-4 text-center"></i>Modo sonoro o silencioso</li>
-                        <li class="flex gap-3"><i class="fas fa-battery-three-quarters text-marca mt-1 w-4 text-center"></i>Batería de respaldo 3 h</li>
-                        <li class="flex gap-3"><i class="fas fa-microphone text-marca mt-1 w-4 text-center"></i>Funciona con Alexa y Google</li>
-                        <li class="flex gap-3"><i class="fas fa-shield-halved text-marca mt-1 w-4 text-center"></i>Antisabotaje (botón tamper)</li>
-                        <li class="flex gap-3"><i class="fas fa-plus text-marca mt-1 w-4 text-center"></i>Hasta 24 sensores y 50 controles</li>
-                        <li class="flex gap-3"><i class="fas fa-ruler-combined text-marca mt-1 w-4 text-center"></i>Pequeña: 9 × 9 × 2.5 cm</li>
-                    </ul>
-                    <p class="text-sm text-suave bg-superficie rounded-2xl px-4 py-3 mb-7"><b class="text-tinta">Incluye:</b> panel de alarma, sensor de movimiento, sensores magnéticos de puerta y control remoto. Instalación y configuración desde $500.</p>
-                    <div class="mt-auto flex flex-col sm:flex-row gap-3">
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20nueva%20Alarma%20WiFi%20WG1T%20de%20%24950.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="flex-1 text-center bg-wa hover:bg-wa-osc text-white font-semibold py-3.5 rounded-full"><i class="fab fa-whatsapp mr-1"></i>Quiero la WG1T</a>
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20%C2%BFMe%20pueden%20mandar%20un%20video%20de%20la%20Alarma%20WiFi%20WG1T%20funcionando%3F" target="_blank" rel="noopener" class="flex-1 text-center border border-linea hover:bg-superficie font-semibold py-3.5 rounded-full text-sm">Pedir video de demostración</a>
-                    </div>
-                </div>
-            </article>
-
-            <h3 class="text-lg font-bold text-tinta mb-5 reveal">Más opciones de alarma</h3>
-            <div class="grid md:grid-cols-3 gap-6">
-                <article class="card overflow-hidden flex flex-col reveal">
-                    <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-wifi.webp', 'Alarma WiFi desde $1,250')" class="aspect-[4/3] bg-white border-b border-linea"><img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-wifi.webp" alt="Alarma WiFi con sensores inalámbricos" class="w-full h-full object-contain p-6"></button>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Alarma WiFi</h3>
-                        <p class="text-suave text-sm mt-1 mb-4">Para casas y locales con internet estable.</p>
-                        <p class="mb-6"><span class="text-suave text-sm">desde </span><span class="font-display text-3xl font-extrabold text-tinta">$1,250</span></p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>5 sensores inalámbricos</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sirena sonora</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Alertas y control en la app</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Admite más sensores</li>
-                        </ul>
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20Alarma%20WiFi%20desde%20%241%2C250.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-3 rounded-full text-sm"><i class="fab fa-whatsapp mr-1"></i>Quiero esta alarma</a>
-                    </div>
-                </article>
-
-                <article class="card overflow-hidden flex flex-col reveal ring-2 ring-marca relative">
-                    <span class="absolute top-4 right-4 z-10 bg-marca text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Recomendada</span>
-                    <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-3g-wifi.webp', 'Alarma WiFi + 3G por $1,650')" class="aspect-[4/3] bg-white border-b border-linea"><img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-3g-wifi.webp" alt="Alarma WiFi + 3G con sensores inalámbricos" class="w-full h-full object-contain p-6"></button>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Alarma WiFi + 3G</h3>
-                        <p class="text-suave text-sm mt-1 mb-4">Sigue avisando con SIM card si se va el internet.</p>
-                        <p class="mb-6"><span class="font-display text-3xl font-extrabold text-tinta">$1,650</span></p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>5 sensores inalámbricos</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Funciona con WiFi y SIM card</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sirena y alertas en tiempo real</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Ideal para bodegas y casas solas</li>
-                        </ul>
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20la%20Alarma%20WiFi%20%2B%203G%20de%20%241%2C650.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center bg-wa hover:bg-wa-osc text-white font-semibold py-3 rounded-full text-sm"><i class="fab fa-whatsapp mr-1"></i>Quiero esta alarma</a>
-                    </div>
-                </article>
-
-                <article class="card overflow-hidden flex flex-col reveal">
-                    <button type="button" onclick="openLightbox('assets/seguridad360/web/alarma-casa-negocio.webp', 'Alarma WiFi a medida para casa o negocio')" class="aspect-[4/3] bg-white border-b border-linea overflow-hidden"><img loading="lazy" decoding="async" src="assets/seguridad360/web/alarma-casa-negocio.webp" alt="Sistema de alarma WiFi para casa o negocio" class="w-full h-full object-cover"></button>
-                    <div class="p-7 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold text-tinta">Alarma a medida</h3>
-                        <p class="text-suave text-sm mt-1 mb-4">Para lugares grandes o con muchas entradas.</p>
-                        <p class="mb-6"><span class="font-display text-3xl font-extrabold text-tinta">Cotizar</span> <span class="text-suave text-sm">según sensores</span></p>
-                        <ul class="space-y-2.5 text-[15px] text-texto/80 mb-8 flex-grow">
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sensores de puerta y ventana</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sensores de movimiento PIR</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Sirena de alta potencia</li>
-                            <li class="flex gap-3"><i class="fas fa-check text-marca mt-1"></i>Controles remotos</li>
-                        </ul>
-                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20cotizar%20una%20alarma%20a%20medida%20para%20mi%20casa%20o%20negocio.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="text-center border border-linea hover:bg-superficie font-semibold py-3 rounded-full text-sm"><i class="fab fa-whatsapp mr-1"></i>Cotizar a medida</a>
-                    </div>
-                </article>
-            </div>
-
-            <!-- Comparativa -->
-            <div class="mt-12 card overflow-x-auto reveal">
-                <table class="w-full text-[15px] text-left min-w-[680px]">
-                    <thead class="bg-superficie text-tinta">
-                        <tr>
-                            <th class="py-4 px-6 font-semibold text-suave text-sm">Comparativa</th>
-                            <th class="py-4 px-4 font-bold">WG1T <span class="text-[10px] font-bold uppercase bg-solar text-tinta px-1.5 py-0.5 rounded ml-1">Nueva</span></th>
-                            <th class="py-4 px-4 font-bold">WiFi</th>
-                            <th class="py-4 px-4 font-bold text-marca">WiFi + 3G</th>
-                            <th class="py-4 px-4 font-bold">A medida</th>
-                        </tr>
-                    </thead>
-                    <tbody class="divide-y divide-linea">
-                        <tr><td class="py-4 px-6 text-suave">Precio</td><td class="px-4 font-semibold" data-precio-wg1t>$950</td><td class="px-4 font-semibold">Desde $1,250</td><td class="px-4 font-semibold">$1,650</td><td class="px-4 font-semibold">Cotizar</td></tr>
-                        <tr><td class="py-4 px-6 text-suave">Sensores incluidos</td><td class="px-4">Movimiento + puerta</td><td class="px-4">5</td><td class="px-4">5</td><td class="px-4">Los que necesites</td></tr>
-                        <tr><td class="py-4 px-6 text-suave">Sirena + alerta al celular</td><td class="px-4"><i class="fas fa-check text-wa-osc"></i> <span class="text-sm text-suave">88 dB</span></td><td class="px-4"><i class="fas fa-check text-wa-osc"></i></td><td class="px-4"><i class="fas fa-check text-wa-osc"></i></td><td class="px-4"><i class="fas fa-check text-wa-osc"></i></td></tr>
-                        <tr><td class="py-4 px-6 text-suave">Avisa aunque no haya internet</td><td class="px-4"><i class="fas fa-minus text-suave/60"></i></td><td class="px-4"><i class="fas fa-minus text-suave/60"></i></td><td class="px-4"><i class="fas fa-check text-wa-osc"></i> <span class="text-sm text-suave">con SIM</span></td><td class="px-4 text-sm text-suave">Según equipo</td></tr>
-                        <tr><td class="py-4 px-6 text-suave">Ideal para</td><td class="px-4">Casa o departamento</td><td class="px-4">Casa o local</td><td class="px-4">Bodega, casa sola</td><td class="px-4">Lugares grandes</td></tr>
-                        <tr><td class="py-4 px-6 text-suave">Instalación y configuración</td><td class="px-4" colspan="4">Desde $500</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================
-         7. INSTALACIÓN Y GARANTÍA
+         5. INSTALACIÓN Y GARANTÍA
     ========================================== -->
     <section id="instalacion" class="py-20 md:py-28 bg-tinta text-white relative overflow-hidden">
         <div class="absolute -top-40 -right-40 w-[36rem] h-[36rem] rounded-full bg-marca/30 blur-3xl pointer-events-none"></div>
         <div class="max-w-7xl mx-auto px-5 relative">
             <div class="max-w-2xl mb-12 reveal">
                 <span class="eyebrow eyebrow-claro mb-4">Instalación profesional</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold mb-4">No te preocupes por instalarla. Lo hacemos por ti.</h2>
-                <p class="text-white font-bold mb-3"><i class="fas fa-location-dot text-solar mr-2"></i>Servicio de instalación disponible únicamente en Mérida, Yucatán.</p>
-                <p class="text-white/70 text-lg">Vamos a tu casa o negocio en Mérida, instalamos el equipo, lo configuramos en tu celular y te enseñamos a usarlo.</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-4">¿En Mérida? Lo instalamos por ti.</h2>
+                <p class="text-solar font-bold mb-3"><i class="fas fa-location-dot mr-2"></i>Servicio de instalación disponible únicamente en Mérida, Yucatán.</p>
+                <p class="text-white/75 text-lg">Vamos a tu casa o negocio, instalamos el equipo, lo dejamos configurado en tu celular y te enseñamos a usarlo. Para el resto de México enviamos el equipo listo y te guiamos por WhatsApp.</p>
             </div>
             <div class="grid md:grid-cols-2 gap-6 mb-10">
                 <div class="rounded-3xl bg-white/[0.06] border border-white/10 p-7 md:p-8 reveal">
                     <span class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-xl mb-5"><i class="fas fa-video"></i></span>
-                    <h3 class="text-xl font-bold mb-1">Cámaras WiFi</h3>
-                    <p class="text-white/65 text-sm mb-5">Instalación, conexión a tu WiFi y configuración de la app en tu celular.</p>
+                    <h3 class="text-xl font-bold mb-1">Instalación de Cámaras WiFi</h3>
+                    <p class="text-white/65 text-sm mb-5">Colocación física, enlace a tu WiFi y configuración completa de la app en tu celular.</p>
                     <p><span class="text-white/60 text-sm">desde </span><span class="font-display text-4xl font-extrabold">$350</span></p>
                 </div>
                 <div class="rounded-3xl bg-white/[0.06] border border-white/10 p-7 md:p-8 reveal">
                     <span class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-xl mb-5"><i class="fas fa-bell"></i></span>
-                    <h3 class="text-xl font-bold mb-1">Alarmas WiFi</h3>
-                    <p class="text-white/65 text-sm mb-5">Colocación de sensores y sirena, enlace con la app y prueba completa.</p>
-                    <p><span class="text-white/60 text-sm">desde </span><span class="font-display text-4xl font-extrabold">$500</span></p>
+                    <h3 class="text-xl font-bold mb-1">Instalación de Alarmas WiFi</h3>
+                    <p class="text-white/65 text-sm mb-5">Colocación de sensores y sirena, enlace con la app y prueba completa de funcionamiento.</p>
+                    <p><span class="text-white/60 text-sm">desde </span><span class="font-display text-4xl font-extrabold">$1,100</span></p>
                 </div>
             </div>
-            <div class="grid sm:grid-cols-3 gap-4 reveal">
-                <div class="flex items-center gap-3 rounded-2xl bg-white/[0.04] border border-white/10 p-4"><i class="fas fa-truck-fast text-wa text-xl"></i><span class="text-sm"><b class="block">Envíos a todo México</b><span class="text-white/60">Consulta disponibilidad y costo</span></span></div>
-                <div class="flex items-center gap-3 rounded-2xl bg-white/[0.04] border border-white/10 p-4"><i class="fas fa-shield-halved text-[#8FB4FF] text-xl"></i><span class="text-sm"><b class="block">3 meses de garantía</b><span class="text-white/60">Respaldo local en Mérida</span></span></div>
-                <div class="flex items-center gap-3 rounded-2xl bg-white/[0.04] border border-white/10 p-4"><i class="fas fa-mobile-screen text-solar text-xl"></i><span class="text-sm"><b class="block">Te enseñamos a usarla</b><span class="text-white/60">Configurada en tu celular</span></span></div>
-            </div>
-            <div class="mt-10 reveal">
-                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20cotizar%20equipo%20con%20instalaci%C3%B3n.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full"><i class="fab fa-whatsapp text-xl"></i>Cotizar con instalación</a>
+            <div class="mt-8 reveal">
+                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Quiero%20cotizar%20equipo%20con%20instalaci%C3%B3n%20en%20M%C3%A9rida.%20%C2%BFMe%20das%20informaci%C3%B3n%3F" target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 bg-wa hover:bg-wa-osc text-white font-semibold py-4 px-7 rounded-full transition-colors">
+                    <i class="fab fa-whatsapp text-xl"></i>Cotizar equipo con instalación
+                </a>
             </div>
         </div>
     </section>
 
     <!-- =========================================
-         8. CÓMO COMPRAR
+         6. CÓMO COMPRAR
     ========================================== -->
     <section id="como-comprar" class="py-20 md:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-5">
             <div class="max-w-2xl mb-12 reveal">
                 <span class="eyebrow mb-4">Cómo comprar</span>
                 <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">Comprar es fácil y sin riesgo</h2>
-                <p class="text-suave text-lg">Consulta productos y cotiza por WhatsApp. Realizamos envíos a todo México.</p>
+                <p class="text-suave text-lg">Todo el proceso es directo por WhatsApp. Realizamos envíos a todo México e instalación local en Mérida.</p>
             </div>
             <ol class="grid md:grid-cols-3 gap-6">
                 <li class="card p-7 reveal">
                     <span class="font-display text-5xl font-extrabold text-marca/20">01</span>
                     <h3 class="text-lg font-bold text-tinta mt-3 mb-1">Escríbenos por WhatsApp</h3>
-                    <p class="text-suave text-[15px]">Cuéntanos qué quieres proteger y en qué ciudad te encuentras.</p>
+                    <p class="text-suave text-[15px]">Cuéntanos qué espacio quieres proteger y en qué ciudad te encuentras.</p>
                 </li>
                 <li class="card p-7 reveal">
                     <span class="font-display text-5xl font-extrabold text-marca/20">02</span>
-                    <h3 class="text-lg font-bold text-tinta mt-3 mb-1">Te mostramos cómo funciona</h3>
-                    <p class="text-suave text-[15px]">Te recomendamos la mejor opción y te enviamos video del equipo funcionando.</p>
+                    <h3 class="text-lg font-bold text-tinta mt-3 mb-1">Asesoría y video real</h3>
+                    <p class="text-suave text-[15px]">Te recomendamos el equipo ideal y resolvemos todas tus dudas antes de comprar.</p>
                 </li>
                 <li class="card p-7 reveal">
                     <span class="font-display text-5xl font-extrabold text-marca/20">03</span>
-                    <h3 class="text-lg font-bold text-tinta mt-3 mb-1">Coordinamos tu envío</h3>
-                    <p class="text-suave text-[15px]">Te confirmamos disponibilidad, costo y opciones de envío a tu ciudad. En Mérida también ofrecemos instalación.</p>
+                    <h3 class="text-lg font-bold text-tinta mt-3 mb-1">Envío o instalación</h3>
+                    <p class="text-suave text-[15px]">Coordinamos el envío a tu ciudad o agendamos tu instalación profesional en Mérida.</p>
                 </li>
             </ol>
         </div>
     </section>
 
     <!-- =========================================
-         9. EN ACCIÓN (VIDEO + FOTOS)
+         7. PREGUNTAS FRECUENTES
     ========================================== -->
-    <section id="videos" class="py-20 md:py-28 bg-superficie">
-        <div class="max-w-7xl mx-auto px-5">
-            <div class="max-w-2xl mb-12 reveal">
-                <span class="eyebrow mb-4">En acción</span>
-                <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">Mira cómo funciona</h2>
-                <p class="text-suave text-lg">Pide por WhatsApp un video del equipo funcionando antes de comprar.</p>
-            </div>
-            <div class="grid lg:grid-cols-3 gap-6">
-                <div class="card overflow-hidden lg:col-span-2 lg:row-span-2 reveal">
-                    <video preload="none" class="w-full aspect-video object-cover bg-black" src="assets/seguridad360/intrusion-video.mp4" poster="assets/seguridad360/web/intrusion-ladrones.webp" controls playsinline></video>
-                    <div class="p-6">
-                        <h3 class="font-bold text-lg text-tinta">Cuando alguien entra, cada segundo cuenta</h3>
-                        <p class="text-suave text-sm mt-1">Por eso conviene tener alertas, grabación y monitoreo desde el celular antes de que pase algo.</p>
-                    </div>
-                </div>
-                <button type="button" onclick="openLightbox('assets/seguridad360/web/video-portero-app.webp', 'Video portero WiFi desde el celular')" class="card overflow-hidden text-left group reveal">
-                    <div class="aspect-[16/10] overflow-hidden"><img loading="lazy" decoding="async" src="assets/seguridad360/web/video-portero-app.webp" alt="Video portero WiFi en el celular" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
-                    <div class="p-5"><h3 class="font-bold text-tinta">Video portero en tu celular</h3></div>
-                </button>
-                <button type="button" onclick="openLightbox('assets/seguridad360/web/solar-escenarios.webp', 'Casa, negocio, bodega o terreno')" class="card overflow-hidden text-left group reveal">
-                    <div class="aspect-[16/10] overflow-hidden"><img loading="lazy" decoding="async" src="assets/seguridad360/web/solar-escenarios.webp" alt="Escenarios de uso de la cámara solar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></div>
-                    <div class="p-5"><h3 class="font-bold text-tinta">Casa, negocio, bodega o terreno</h3></div>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================
-         10. PREGUNTAS FRECUENTES
-    ========================================== -->
-    <section id="faq" class="py-20 md:py-28 bg-white">
+    <section id="faq" class="py-20 md:py-28 bg-superficie border-t border-linea">
         <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-[1fr_1.4fr] gap-12">
             <div class="reveal">
                 <span class="eyebrow mb-4">Preguntas frecuentes</span>
                 <h2 class="text-3xl md:text-5xl font-extrabold text-tinta mb-4">Resolvemos tus dudas</h2>
-                <p class="text-suave text-lg mb-6">¿Tienes otra pregunta? Escríbenos y te respondemos por WhatsApp.</p>
-                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Tengo%20una%20pregunta%3A" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-linea hover:bg-superficie font-semibold py-3 px-6 rounded-full text-sm"><i class="fab fa-whatsapp text-wa-osc text-lg"></i>Hacer una pregunta</a>
+                <p class="text-suave text-lg mb-6">¿Tienes otra pregunta? Escríbenos directo por WhatsApp y te respondemos al momento.</p>
+                <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida.%20Tengo%20una%20pregunta%3A" target="_blank" rel="noopener"
+                   class="inline-flex items-center gap-2 bg-white border border-linea hover:border-wa hover:bg-wa hover:text-white font-semibold py-3 px-6 rounded-full text-sm transition-colors">
+                    <i class="fab fa-whatsapp text-lg"></i>Hacer una pregunta
+                </a>
             </div>
-            <div class="divide-y divide-linea border-y border-linea reveal">
+            <div class="bg-white rounded-3xl border border-linea px-6 md:px-8 divide-y divide-linea reveal shadow-suave">
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Hacen envíos a todo México?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
-                    <p class="text-suave mt-3">Sí, realizamos envíos a todo México. Escríbenos para confirmar disponibilidad, costo y opciones de entrega según tu ubicación.</p>
+                    <p class="text-suave mt-3">Sí, realizamos envíos a todo México. Escríbenos por WhatsApp para confirmar disponibilidad, costo y tiempos de entrega según tu código postal.</p>
                 </details>
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Ustedes lo instalan? ¿Cuánto cuesta?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
-                    <p class="text-suave mt-3">Sí. La instalación y configuración de cámaras WiFi es desde $350 y la de alarmas WiFi desde $500. El precio final depende del lugar y de cuántos equipos sean; te lo confirmamos por WhatsApp.</p>
+                    <p class="text-suave mt-3">Sí, únicamente en Mérida, Yucatán. La instalación y configuración de cámaras WiFi es desde $350 y la de alarmas WiFi desde $1,100 según el lugar y cantidad de equipos.</p>
                 </details>
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Tiene garantía?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
-                    <p class="text-suave mt-3">Sí, 3 meses de garantía. Si tienes cualquier problema, nos escribes por WhatsApp y lo resolvemos aquí en Mérida.</p>
+                    <p class="text-suave mt-3">Sí, todos los equipos cuentan con 3 meses de garantía directa por cualquier defecto de fábrica.</p>
                 </details>
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿La cámara solar funciona sin luz eléctrica?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
@@ -681,34 +814,34 @@
                 </details>
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Qué pasa si se va el internet?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
-                    <p class="text-suave mt-3">La cámara sigue grabando en la memoria microSD; las alertas al celular necesitan internet. Si quieres que la alarma siga avisando sin internet, la opción es la Alarma WiFi + 3G con SIM card.</p>
+                    <p class="text-suave mt-3">La cámara solar sigue grabando en la memoria microSD; las alertas al celular requieren internet. Si necesitas que la alarma siga avisando sin internet, te conviene la Alarma WiFi + 3G con SIM card.</p>
                 </details>
                 <details class="group py-5">
                     <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Funciona con módem Telmex o Infinitum?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
                     <p class="text-suave mt-3">Sí. Para evitar problemas de compatibilidad, la cámara solar incluye un router WiFi dedicado gratis que se conecta a tu módem.</p>
                 </details>
                 <details class="group py-5">
-                    <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Cuál alarma me conviene?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
-                    <p class="text-suave mt-3">La WiFi es ideal para casas o locales con internet estable. La WiFi + 3G es mejor para bodegas o casas que se quedan solas, porque sigue avisando con SIM card si falla el internet.</p>
+                    <summary class="flex justify-between items-center gap-4 font-semibold text-tinta text-[17px]">¿Cuál alarma me conviene más?<i class="fas fa-plus faq-icon text-marca transition-transform"></i></summary>
+                    <p class="text-suave mt-3">La WG1T ($950) es compacta, con panel luminoso y Alexa para casa o depto. La Alarma WiFi ($1,450) incluye 5 sensores inalámbricos para casas o locales. La WiFi + 3G ($1,650) es ideal para bodegas o casas solas porque avisa por SIM card aunque falle el internet.</p>
                 </details>
             </div>
         </div>
     </section>
 
     <!-- =========================================
-         11. CTA FINAL + FORMULARIO
+         8. CTA FINAL + COTIZADOR WHATSAPP
     ========================================== -->
-    <section id="cotizar" class="py-20 md:py-28 bg-superficie">
+    <section id="cotizar" class="py-20 md:py-28 bg-white">
         <div class="max-w-7xl mx-auto px-5">
             <div class="rounded-[2rem] hero-bg text-white p-8 md:p-14 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center overflow-hidden reveal">
                 <div>
                     <span class="eyebrow eyebrow-claro mb-4">Cotiza en minutos</span>
                     <h2 class="text-3xl md:text-5xl font-extrabold mb-5">Empieza a proteger tu casa o negocio hoy</h2>
-                    <p class="text-white/75 text-lg mb-8">Llena estos datos y te llega la cotización por WhatsApp, con instalación si la necesitas.</p>
+                    <p class="text-white/75 text-lg mb-8">Completa estos datos y se abrirá tu mensaje listo en WhatsApp para atenderte de inmediato.</p>
                     <ul class="space-y-3 text-white/85">
-                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>Envíos a todo México</li>
-                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>3 meses de garantía</li>
-                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>Instalación desde $350</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>Atención exclusiva por WhatsApp (999 185 0841)</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>Envíos a todo México y garantía de 3 meses</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-circle-check text-wa"></i>Instalación en Mérida desde $350</li>
                     </ul>
                 </div>
                 <form id="waForm" onsubmit="sendWhatsApp(event)" class="bg-white text-texto rounded-3xl p-6 md:p-8 space-y-4 shadow-alta">
@@ -717,28 +850,37 @@
                         <input type="text" id="name" required autocomplete="given-name" class="w-full mt-1.5 bg-superficie border border-linea rounded-xl p-3.5 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/20" placeholder="Tu nombre">
                     </div>
                     <div>
-                        <label for="zone" class="text-sm font-semibold text-tinta">Zona de Mérida</label>
-                        <input type="text" id="zone" required class="w-full mt-1.5 bg-superficie border border-linea rounded-xl p-3.5 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/20" placeholder="Ej. Centro, Norte, Caucel...">
+                        <label for="zone" class="text-sm font-semibold text-tinta">Ciudad o zona de Mérida</label>
+                        <input type="text" id="zone" required class="w-full mt-1.5 bg-superficie border border-linea rounded-xl p-3.5 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/20" placeholder="Ej. Mérida Norte, Centro, o tu ciudad...">
                     </div>
                     <div class="grid sm:grid-cols-2 gap-4">
                         <div>
                             <label for="protect" class="text-sm font-semibold text-tinta">¿Qué proteges?</label>
                             <select id="protect" class="w-full mt-1.5 bg-superficie border border-linea rounded-xl p-3.5 focus:border-marca focus:outline-none">
-                                <option>Casa</option><option>Negocio / Local</option><option>Bodega / Terreno</option><option>Otro</option>
+                                <option>Casa</option>
+                                <option>Negocio / Local</option>
+                                <option>Bodega / Terreno</option>
+                                <option>Otro</option>
                             </select>
                         </div>
                         <div>
                             <label for="product" class="text-sm font-semibold text-tinta">Producto</label>
                             <select id="product" class="w-full mt-1.5 bg-superficie border border-linea rounded-xl p-3.5 focus:border-marca focus:outline-none">
-                                <option>Quiero recomendación</option><option>Cámara solar</option><option>Video Portero WiFi</option><option>Alarma WiFi WG1T (nueva)</option><option>Alarma WiFi</option><option>Alarma WiFi + 3G</option><option>Alarma a medida</option>
+                                <option>Quiero recomendación</option>
+                                <option>Cámara Solar WiFi ($990 + router gratis)</option>
+                                <option>Video Portero WiFi ($650)</option>
+                                <option>Alarma WiFi WG1T ($950)</option>
+                                <option>Alarma WiFi ($1,450)</option>
+                                <option>Alarma WiFi + 3G ($1,650)</option>
+                                <option>Alarma a medida</option>
                             </select>
                         </div>
                     </div>
-                    <label class="flex items-center gap-3 text-sm text-tinta">
-                        <input type="checkbox" id="install" class="w-5 h-5 accent-[#1D5BD8]" checked> Quiero que me lo instalen
+                    <label class="flex items-center gap-3 text-sm text-tinta cursor-pointer">
+                        <input type="checkbox" id="install" class="w-5 h-5 accent-[#1D5BD8]" checked> Requiero instalación (disponible en Mérida)
                     </label>
                     <button type="submit" class="w-full bg-wa hover:bg-wa-osc text-white font-semibold py-4 rounded-full flex items-center justify-center gap-2 transition-colors">
-                        <i class="fab fa-whatsapp text-xl"></i> Enviar por WhatsApp
+                        <i class="fab fa-whatsapp text-xl"></i> Enviar cotización por WhatsApp
                     </button>
                 </form>
             </div>
@@ -746,36 +888,40 @@
     </section>
 
     <!-- =========================================
-         12. PIE DE PÁGINA
+         9. PIE DE PÁGINA
     ========================================== -->
-    <footer class="bg-white border-t border-linea">
+    <footer class="bg-superficie border-t border-linea">
         <div class="max-w-7xl mx-auto px-5 py-14 grid md:grid-cols-[1.4fr_1fr_1fr] gap-10">
             <div>
                 <a href="#hero" class="flex items-center gap-2.5 mb-4">
                     <img loading="lazy" src="assets/seguridad360/web/logo360.webp" alt="Logo Seguridad 360" width="48" height="48" class="w-12 h-12 object-contain">
                     <span class="font-display font-extrabold text-xl text-tinta leading-none">Seguridad 360<span class="block text-[10px] font-bold text-marca uppercase tracking-[0.24em] mt-1">Mérida</span></span>
                 </a>
-                <p class="text-suave text-sm max-w-sm">Cámaras solares, video porteros y alarmas WiFi para casa y negocio con envíos a todo México, instalación local en Mérida y garantía.</p>
+                <p class="text-suave text-sm max-w-sm">Cámaras solares, video porteros y alarmas WiFi para casa y negocio con envíos a todo México, instalación local en Mérida y 3 meses de garantía.</p>
             </div>
             <div>
-                <h4 class="font-bold text-tinta mb-4">Productos</h4>
+                <h4 class="font-bold text-tinta mb-4">Secciones</h4>
                 <ul class="space-y-2.5 text-suave text-sm">
-                    <li><a href="#camara-solar" class="hover:text-tinta">Cámara solar WiFi</a></li>
-                    <li><a href="#productos" class="hover:text-tinta">Video portero WiFi</a></li>
-                    <li><a href="#alarma-wg1t" class="hover:text-tinta">Alarma WiFi WG1T (nueva)</a></li>
-                    <li><a href="#alarmas" class="hover:text-tinta">Alarmas WiFi y WiFi + 3G</a></li>
-                    <li><a href="#instalacion" class="hover:text-tinta">Instalación y configuración</a></li>
+                    <li><a href="#camara-solar" class="hover:text-tinta">Cámara Solar WiFi ($990)</a></li>
+                    <li><a href="#productos" class="hover:text-tinta">Catálogo completo de productos</a></li>
+                    <li><a href="#instalacion" class="hover:text-tinta">Instalación en Mérida</a></li>
+                    <li><a href="#como-comprar" class="hover:text-tinta">Cómo comprar</a></li>
+                    <li><a href="#faq" class="hover:text-tinta">Preguntas frecuentes</a></li>
                 </ul>
             </div>
             <div>
                 <h4 class="font-bold text-tinta mb-4">Contacto</h4>
                 <ul class="space-y-2.5 text-suave text-sm">
-                    <li><i class="fas fa-location-dot w-5"></i>Mérida, Yucatán</li>
-                    <li><a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida." target="_blank" rel="noopener" class="hover:text-tinta"><i class="fab fa-whatsapp w-5"></i>999 185 0841</a></li>
+                    <li><i class="fas fa-location-dot w-5 text-marca"></i>Mérida, Yucatán · Envíos a todo México</li>
+                    <li>
+                        <a href="https://wa.me/529991850841?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Seguridad%20360%20M%C3%A9rida." target="_blank" rel="noopener" class="hover:text-tinta inline-flex items-center font-medium text-tinta">
+                            <i class="fab fa-whatsapp w-5 text-wa-osc text-base"></i>999 185 0841 (Solo WhatsApp)
+                        </a>
+                    </li>
                 </ul>
             </div>
         </div>
-        <div class="border-t border-linea">
+        <div class="border-t border-linea bg-white">
             <div class="max-w-7xl mx-auto px-5 py-6 text-xs text-suave flex flex-col sm:flex-row justify-between gap-2">
                 <p>© 2026 Seguridad 360 Mérida. Todos los derechos reservados.</p>
                 <p>Sitio desarrollado por Xinfin Lab.</p>
@@ -783,17 +929,42 @@
         </div>
     </footer>
 
-    <div id="imageLightbox" class="lightbox fixed inset-0 z-[80] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Imagen ampliada" onclick="closeLightbox(event)">
-        <div class="relative">
-            <button type="button" onclick="closeLightbox()" aria-label="Cerrar imagen" class="absolute -top-12 right-0 w-10 h-10 rounded-full bg-white/10 border border-white/20 text-white hover:bg-white hover:text-tinta transition-colors">
+    <!-- Modal Visor de Imagen -->
+    <div id="imageLightbox" class="modal-backdrop lightbox fixed inset-0 z-[80] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Imagen ampliada" onclick="closeLightbox(event)">
+        <div class="relative max-w-full">
+            <button type="button" onclick="closeLightbox()" aria-label="Cerrar imagen" class="absolute -top-12 right-0 w-10 h-10 rounded-full bg-white/15 border border-white/20 text-white hover:bg-white hover:text-tinta transition-colors">
                 <i class="fas fa-xmark"></i>
             </button>
-            <img id="lightboxImage" src="" alt="" class="rounded-2xl shadow-2xl bg-white">
+            <img id="lightboxImage" src="" alt="" class="rounded-2xl shadow-2xl bg-white mx-auto">
             <p id="lightboxCaption" class="mt-3 text-center text-sm text-gray-200"></p>
         </div>
     </div>
 
+    <!-- Modal Galería WG1T (13 fotos) -->
+    <div id="wg1tModal" class="modal-backdrop fixed inset-0 z-[75] bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Galería Alarma WiFi WG1T" onclick="closeWg1tModal(event)">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-4 sm:p-6 shadow-2xl relative" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between gap-4 mb-4">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-marca">Alarma WiFi WG1T · $950 MXN</span>
+                    <h3 id="wg1tModalCaption" class="font-bold text-lg text-tinta">Alarma WiFi WG1T</h3>
+                </div>
+                <button type="button" onclick="closeWg1tModal()" aria-label="Cerrar galería" class="w-10 h-10 rounded-full border border-linea text-tinta hover:bg-superficie flex items-center justify-center shrink-0">
+                    <i class="fas fa-xmark"></i>
+                </button>
+            </div>
+            <div class="relative aspect-square sm:aspect-[4/3] rounded-2xl overflow-hidden bg-superficie border border-linea">
+                <img id="wg1tModalMain" src="assets/seguridad360/web/wg1t-principal.webp" alt="Alarma WiFi inteligente WG1T" class="w-full h-full object-contain bg-white">
+                <button type="button" onclick="changeWg1tSlide(-1)" aria-label="Imagen anterior" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-left"></i></button>
+                <button type="button" onclick="changeWg1tSlide(1)" aria-label="Imagen siguiente" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 shadow-suave text-tinta hover:bg-white"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div id="wg1tModalThumbs" class="flex gap-2 mt-3 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+    </div>
+
     <script>
+        const WA_NUMBER = '529991850841';
+        const YOUTUBE_VIDEO_ID = 'FudaITZaVBQ';
+
         // 1. Aparición al hacer scroll
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -815,7 +986,60 @@
             btn.querySelector('i').className = open ? 'fas fa-xmark' : 'fas fa-bars';
         }
 
-        // 3. Galerías de producto
+        // 3. Reproductor YouTube + Pestañas de Cámara Solar
+        let ytLoaded = false;
+        function setSolarMedia(mode) {
+            const videoPanel = document.getElementById('solarVideoPanel');
+            const photosPanel = document.getElementById('solarPhotosPanel');
+            const tabVideo = document.getElementById('solarTabVideo');
+            const tabPhotos = document.getElementById('solarTabPhotos');
+
+            if (mode === 'video') {
+                videoPanel.classList.remove('hidden');
+                photosPanel.classList.add('hidden');
+                tabVideo.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-solar text-tinta';
+                tabPhotos.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors text-white/80 hover:text-white';
+            } else {
+                photosPanel.classList.remove('hidden');
+                videoPanel.classList.add('hidden');
+                tabPhotos.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors bg-solar text-tinta';
+                tabVideo.className = 'px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors text-white/80 hover:text-white';
+            }
+        }
+
+        function playSolarYouTube(scrollToSection = false) {
+            if (scrollToSection) {
+                document.getElementById('camara-solar').scrollIntoView({ behavior: 'smooth' });
+            }
+            setSolarMedia('video');
+            if (ytLoaded) return;
+
+            const facade = document.getElementById('ytFacadeBtn');
+            const container = document.getElementById('ytPlayerContainer');
+            facade.classList.add('hidden');
+            container.classList.remove('hidden');
+            container.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0" title="Funcionalidades de la Cámara Solar WiFi Seguridad 360" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+            ytLoaded = true;
+        }
+
+        // 4. Filtro del catálogo unificado
+        function filterCatalog(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                const isSelected = btn.dataset.filter === category;
+                btn.classList.toggle('active', isSelected);
+                if (!isSelected) {
+                    btn.classList.add('text-suave');
+                } else {
+                    btn.classList.remove('text-suave');
+                }
+            });
+            document.querySelectorAll('.catalog-group').forEach(group => {
+                const show = category === 'all' || group.dataset.category === category;
+                group.classList.toggle('hidden', !show);
+            });
+        }
+
+        // 5. Galería Cámara Solar
         const galleries = {};
         let activeGallery = null;
         function makeGallery(key, images) {
@@ -826,7 +1050,7 @@
             images.forEach((img, i) => {
                 const b = document.createElement('button');
                 b.type = 'button';
-                b.className = 'gallery-thumb shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-xl overflow-hidden' + (i === 0 ? ' active' : '');
+                b.className = 'gallery-thumb shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-xl overflow-hidden bg-white' + (i === 0 ? ' active' : '');
                 b.setAttribute('aria-label', img.caption);
                 b.onclick = () => set(i);
                 b.innerHTML = `<img loading="lazy" src="${img.src}" alt="" class="w-full h-full object-cover">`;
@@ -860,7 +1084,9 @@
             { src: W + 'solar-encendido.webp', caption: 'Baterías y encendido', alt: 'Baterías y botón de encendido' },
             { src: W + 'solar-escenarios.webp', caption: 'Dónde usarla', alt: 'Escenarios de uso de la cámara solar' }
         ]);
-        makeGallery('wg1t', [
+
+        // 6. Modal Galería WG1T
+        const wg1tImages = [
             { src: W + 'wg1t-principal.webp', caption: 'Alarma WiFi WG1T', alt: 'Alarma WiFi inteligente WG1T y sus funciones' },
             { src: W + 'wg1t-hogar.webp', caption: 'Protege tu hogar', alt: 'Alarma WG1T en una sala' },
             { src: W + 'wg1t-panel-luminoso.webp', caption: 'Panel luminoso con sirena 88 dB', alt: 'Panel luminoso con sirena interna' },
@@ -874,9 +1100,40 @@
             { src: W + 'wg1t-sensor-puerta.webp', caption: 'Sensor magnético de puerta', alt: 'Sensor magnético de puerta' },
             { src: W + 'wg1t-control-remoto.webp', caption: 'Control remoto incluido', alt: 'Control remoto y app en el celular' },
             { src: W + 'wg1t-casa.webp', caption: 'Sensores en toda la casa', alt: 'Distribución de sensores en una casa' }
-        ]);
+        ];
+        let wg1tIndex = 0;
+        const wg1tThumbs = document.getElementById('wg1tModalThumbs');
+        wg1tImages.forEach((img, i) => {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'gallery-thumb shrink-0 w-16 h-16 rounded-xl overflow-hidden bg-superficie' + (i === 0 ? ' active' : '');
+            b.setAttribute('aria-label', img.caption);
+            b.onclick = () => setWg1tSlide(i);
+            b.innerHTML = `<img loading="lazy" src="${img.src}" alt="" class="w-full h-full object-cover">`;
+            wg1tThumbs.appendChild(b);
+        });
+        function setWg1tSlide(i) {
+            wg1tIndex = (i + wg1tImages.length) % wg1tImages.length;
+            const main = document.getElementById('wg1tModalMain');
+            main.src = wg1tImages[wg1tIndex].src;
+            main.alt = wg1tImages[wg1tIndex].alt;
+            document.getElementById('wg1tModalCaption').textContent = wg1tImages[wg1tIndex].caption;
+            [...wg1tThumbs.children].forEach((t, n) => t.classList.toggle('active', n === wg1tIndex));
+            wg1tThumbs.children[wg1tIndex].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+        }
+        function changeWg1tSlide(delta) { setWg1tSlide(wg1tIndex + delta); }
+        function openWg1tModal(startIndex = 0) {
+            setWg1tSlide(startIndex);
+            document.getElementById('wg1tModal').classList.add('open');
+            document.body.classList.add('overflow-hidden');
+        }
+        function closeWg1tModal(event) {
+            if (event && event.target !== event.currentTarget) return;
+            document.getElementById('wg1tModal').classList.remove('open');
+            document.body.classList.remove('overflow-hidden');
+        }
 
-        // 4. Visor de imágenes
+        // 7. Visor de imágenes
         function openLightbox(src, caption = '', alt = '') {
             const image = document.getElementById('lightboxImage');
             image.src = src;
@@ -893,14 +1150,23 @@
         }
         document.addEventListener('keydown', (event) => {
             const lightboxOpen = document.getElementById('imageLightbox').classList.contains('open');
-            if (event.key === 'Escape') closeLightbox();
-            if (!lightboxOpen) return;
-            if (!activeGallery) return;
-            if (event.key === 'ArrowRight') { activeGallery.change(1); activeGallery.openCurrent(); }
-            if (event.key === 'ArrowLeft') { activeGallery.change(-1); activeGallery.openCurrent(); }
+            const wg1tOpen = document.getElementById('wg1tModal').classList.contains('open');
+            if (event.key === 'Escape') {
+                if (lightboxOpen) closeLightbox();
+                if (wg1tOpen) closeWg1tModal();
+            }
+            if (wg1tOpen) {
+                if (event.key === 'ArrowRight') changeWg1tSlide(1);
+                if (event.key === 'ArrowLeft') changeWg1tSlide(-1);
+                return;
+            }
+            if (lightboxOpen && activeGallery) {
+                if (event.key === 'ArrowRight') { activeGallery.change(1); activeGallery.openCurrent(); }
+                if (event.key === 'ArrowLeft') { activeGallery.change(-1); activeGallery.openCurrent(); }
+            }
         });
 
-        // 5. Formulario a WhatsApp
+        // 8. Formulario a WhatsApp
         function sendWhatsApp(e) {
             e.preventDefault();
             const name = document.getElementById('name').value;
@@ -908,8 +1174,8 @@
             const protect = document.getElementById('protect').value;
             const product = document.getElementById('product').value;
             const install = document.getElementById('install').checked ? 'Sí' : 'No';
-            const message = `Hola, vi la página de Seguridad 360 Mérida. Me interesa cotizar.\n\n*Nombre:* ${name}\n*Zona:* ${zone}\n*Quiero proteger:* ${protect}\n*Producto:* ${product}\n*Con instalación:* ${install}\n\n¿Me puedes dar información?`;
-            window.open(`https://wa.me/529991850841?text=${encodeURIComponent(message)}`, '_blank');
+            const message = `Hola, vi la página de Seguridad 360 Mérida. Me interesa cotizar.\n\n*Nombre:* ${name}\n*Ciudad / Zona:* ${zone}\n*Quiero proteger:* ${protect}\n*Producto:* ${product}\n*Con instalación:* ${install}\n\n¿Me puedes dar información?`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
         }
     </script>
 </body>
